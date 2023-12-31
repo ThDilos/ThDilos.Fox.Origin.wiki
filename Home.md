@@ -16,7 +16,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >5. [Unique Taste](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Unique-Taste)
 >6. [Fast-Paced](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Unique-Taste)
 >7. [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Timidity)
->8. Weak
+>8. [Weak](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Weak)
 * Hidden Skills
 >1. Fox Sound Pack
 >2. ThTrackers
