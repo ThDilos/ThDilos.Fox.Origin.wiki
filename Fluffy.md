@@ -40,4 +40,4 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 
 ## Trivia
 1. This skill is highly aesthetic
-2. I don't know how to avoid you fall into powder snow, which foxes should be able to do. So you can climb them instead
+2. I don't know how to avoid stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
