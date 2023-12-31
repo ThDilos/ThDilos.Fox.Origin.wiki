@@ -5,9 +5,9 @@ This Wiki explains all the powers and skills this origin has, in detail.
 
 ## Index
 * Active Skills
->1. [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Pounce)
->2. [Mouth Pouch](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Mouth-Pouch)
->3. [Hunt](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hunt)
+>1. [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce)
+>2. [Hunt](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounceHunt)
+>3. [Mouth Pouch](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#Mouth-Pouch)
 * Passive Skills
 >1. [Agility](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Agility)
 >2. [Foxiality](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Foxiality)
