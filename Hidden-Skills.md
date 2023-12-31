@@ -1,0 +1,43 @@
+# Fox Sound Pace
+
+## Aesthetic Effects
+### When Right-clicked with empty hand by another player:
+1. Play fox.ambient sound
+2. Send messages to bother players
+3. The interaction has a CD of 3s\
+
+### Play Fox Sounds:
+* Play fox.death when death
+* Play fox.hurt when hurt
+* Play fox.eat when eat
+* Play fox.aggro when eat disliked food ([nerfed food](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#unique-taste))
+* Play fox.sleep when sleeping
+* Play fox.ambient when wakeing up
+
+---
+
+## Trivia
+I have no idea whether the Boop interaction even works, I got no one to test with lmao. Plz comment if it actually doesn't work
+
+---
+
+# ThTrackers
+
+## Functions:
+### Fear Recorder:
+Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
+### Haxx!:
+Provide supports for the internal no CD cheats. Activate with /function thorigins:no_cd_cheat\
+Upon Enabling, CDs and Max Jump Count for Active Skill [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce) is repeatly resetted
+### OP-Level Balancer:
+Provide supports for the internal OP Level Adjustor.\
+Default OP Level is at 4. There are 5 pre-setted OP Level, change with /function thorigins:change_op_lvl\
+For more precised OP-level balancing, use command /resource set \<Username\> thorigins:thtrackers_op_lvl \<Value\>\
+Change \<Value\> to 0 will completely nullify the damage bonus of the Active Skills. The Pre-setted level are the values*100, i.e the default OP value is at 400
+
+---
+
+# Loadin
+
+## Functions:
+Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To provide support for the Extended mod, not affecting game play.
