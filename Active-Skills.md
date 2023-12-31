@@ -41,7 +41,7 @@ The Second pounce CD is refreshed instantly. Allowing you to quickly pounce amon
 If you are in the hunting phase, from **Active Skill [Hunt]**, your pouncing attack will be guaranteed to trigger the **_extra strike_**.
 
 ### Magnetoreception:
-If you are in the hunting period, and facing Northeast (y_rotation=-160.-135) or Southwest (y_rotation=-340..-315)\
+If you are in the hunting period and staying invisible, and facing Northeast (y_rotation=-160.-135) or Southwest (y_rotation=-340..-315)\
 Your next pounce in this direction will have additional effects of:
 1. Your attack damage further increases by 25%(Northeast) or 15%(Southwest)
 2. Your reach further increases by 20%
