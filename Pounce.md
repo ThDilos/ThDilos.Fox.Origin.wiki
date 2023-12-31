@@ -1,4 +1,3 @@
-# Pounce
 **Skill Type**: Active Skill\
 **Key**: Primary skill key (Default G)\
 **Cooldown**: 1.5s
