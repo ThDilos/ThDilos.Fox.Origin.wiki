@@ -73,6 +73,6 @@ A blue(Northeast) or less blue-ish(Southwest) screen overlay
 ---
 
 ## Trivia
-1. Jump boost I & II effects will affect the strength of pouncing. 
-2. You cannot use pounce to fly infinitely with elytra. You have to land to replenish the amount of pounces you can initiate.
-3. The 2 Cooldown HUDs have different meaning. The lightning-shaped HUD means you can use the pounce one more time, while the another HUD means you can't.
+1. Jump boost I & II effects will affect the strength of pouncing
+2. You cannot use pounce to fly infinitely with elytra. You have to land to replenish the amount of pounces you can initiate
+3. The 2 Cooldown HUDs have different meaning. The lightning-shaped HUD means you can use the pounce one more time, while the another HUD means you can't
