@@ -1,4 +1,3 @@
-# The Red Fox Origin Power Wiki
 This Wiki explains all the powers and skills this origin has, in detail.
 
 ***
