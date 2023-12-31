@@ -9,7 +9,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >2. [Mouth Pouch](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Mouth-Pouch)
 >3. [Hunt](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hunt)
 * Passive Skills
->1. Agility
+>1. [Agility](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Agility)
 >2. Foxiality
 >3. Fluffy
 >4. Smol
