@@ -10,7 +10,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >3. [Hunt](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hunt)
 * Passive Skills
 >1. [Agility](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Agility)
->2. Foxiality
+>2. [Foxiality](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Foxiality)
 >3. Fluffy
 >4. Smol
 >5. Unique Taste
