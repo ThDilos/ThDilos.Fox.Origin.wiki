@@ -13,7 +13,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >2. [Foxiality](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Foxiality)
 >3. [Fluffy](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Fluffy)
 >4. [Smol](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Smol)
->5. Unique Taste
+>5. [Unique Taste](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Unique-Taste)
 >6. Fast-Paced
 >7. Timidity
 >8. Weak
