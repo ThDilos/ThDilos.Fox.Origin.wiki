@@ -1,4 +1,4 @@
-# Fox Sound Pace
+# Fox Sound Pack
 
 ## Aesthetic Effects
 ### When Right-clicked with empty hand by another player:
