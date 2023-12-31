@@ -34,8 +34,8 @@ And it will trigger the CD of the first pounce.
 If you kill a mob with the effect of pounce applied, while your second pounce CD is not ready,\
 The Second pounce CD is refreshed instantly. Allowing you to quickly pounce among enermies.
 
-### Hunt Pounce:
-If you are in the hunting period, with **Active Skill [Hunt]**, your pouncing attack will be guaranteed to trigger the **_extra strike_**.
+### Hunting Pounce:
+If you are in the hunting phase, from **Active Skill [Hunt]**, your pouncing attack will be guaranteed to trigger the **_extra strike_**.
 
 ### Magnetoreception:
 If you are in the hunting period, and facing Northeast (y_rotation=-160.-135) or Southwest (y_rotation=-340..-315)\
@@ -64,7 +64,7 @@ Play Fox.bite sound
 ### When receiving damages with pounce effects applied:
 Play Fox.screech sound
 
-### When facing the right direction to trigger/continue the Magnetoreception, during the Hunt period:
+### When facing the right direction to trigger/continue the Magnetoreception, during the Hunt phase:
 Show Magnet icons (1 icon for Southwest, 2 icons for Northeast)
 
 ### When Pounced with Magnetoreception Triggered:
