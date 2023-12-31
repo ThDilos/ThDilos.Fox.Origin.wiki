@@ -11,7 +11,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 * Passive Skills
 >1. [Agility](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Agility)
 >2. [Foxiality](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Foxiality)
->3. Fluffy
+>3. [Fluffy](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Fluffy)
 >4. Smol
 >5. Unique Taste
 >6. Fast-Paced
