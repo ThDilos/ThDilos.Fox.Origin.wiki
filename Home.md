@@ -18,6 +18,13 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >7. [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)
 >8. [Weak](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#weak)
 * Hidden Skills
->1. Fox Sound Pack
->2. ThTrackers
->3. loadin
+>1. [Fox Sound Pack](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#fox-sound-pack)
+>2. [ThTrackers](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#thtrackers)
+>3. [loadin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#loadin)
+
+
+
+## Functions Available
+1. Activate [no CD cheats](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#haxx) with /function thorigins:no_cd_cheat
+2. Change [OP-Level](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#op-level-balancer) with /function thorigins:change_op_lvl
+3. In case some power breaks and can't be fixed by exit and re-enter the world, reset everything with /function thorigins:reset_all
