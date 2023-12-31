@@ -25,13 +25,13 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 ---
 
 ## Aesthetic Effects
-### When Soaked, and not in water/under rain:
+### When Soaked, and not in water/under rain: (Crouch to hide effects)
 1. Shaking for around 1s
 2. Spawn Splash Particles
 3. Play wolf.shake sound
 4. Remove soaked effect
 
-### When snowed, and not in powder snow/under snowfall:
+### When snowed, and not in powder snow/under snowfall: (Crouch to hide effects)
 1. Shaking for around 1s
 2. Spawn Snowflake Particles
 3. Play wolf.shake sound
