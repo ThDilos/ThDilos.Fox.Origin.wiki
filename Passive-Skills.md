@@ -64,18 +64,19 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 1. Shaking for around 1s
 2. Spawn Splash Particles
 3. Play wolf.shake sound
-4. Remove soaked effect
+4. Remove Soaked effect
 
 ### When snowed, and not in powder snow/under snowfall: (Crouch to hide effects)
 1. Shaking for around 1s
 2. Spawn Snowflake Particles
 3. Play wolf.shake sound
+4. Remove Snowed effect
 
 ---
 
 ## Trivia
 1. This skill is highly aesthetic
-2. I don't know how to avoid stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
+2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
 
 ---
 
@@ -139,9 +140,9 @@ The 3rd effect is considered the biggest nerf of this origin (by me). You'll hav
 When meeting certain conditions, apply "Fear" effect **Every Tick**
 
 **Fear Effect**:
-1. Shaking (Aesthetic)
+1. Shaking for 8s (Aesthetic)
 2. Speed 1 for 5s
-3. Weakness for 8s
+3. Weakness 1 for 5s
 
 **Fear conditions**
 * 16 blocks near a Polar bear
@@ -150,7 +151,7 @@ When meeting certain conditions, apply "Fear" effect **Every Tick**
 * 30 blocks near a Warden
 * 50 blocks near a Wither
 * 150 blocks near an Ender Dragon
-* Spawn Lightning
+* Spawn of Lightning
 * Current Health is less than 3 hearts
 * In the Nether / In the End
 
