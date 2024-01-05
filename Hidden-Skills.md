@@ -9,6 +9,7 @@
 ### When Right-clicked with empty hand, while you are crouching, by another player who is also crouching:
 1. Play cat.purr sound
 2. Trigger the 3s interaction cooldown
+3. Halve the timer for triggering the [Sleepin] Mode
 
 ### When interaction on the above 2 senario, but you are not crouching:
 1. Play fox.aggro sound
