@@ -24,7 +24,7 @@
 
 ### When hit by a stick:
 1. Play bonk sound
-2. If bonked too much, become a xylophone, reset after 1.5s
+2. If bonked too much, become a xylophone, reset after 1.5s or looping through the whole score
 
 ### When you are not moving for 1 irl minute, or go to sleep:
 Enter the [Sleepin] Mode
