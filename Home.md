@@ -28,3 +28,11 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >1. Activate [no CD cheats](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#haxx) with /function thorigins:no_cd_cheat
 >2. Change [OP-Level](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#op-level-balancer) with /function thorigins:change_op_lvl
 >3. In case some power breaks and can't be fixed by exit and re-enter the world, reset everything with /function thorigins:reset_all
+
+## Trigger Available
+> Change Fox displayed when entering [Sleepin] Mode with /trigger foxtype
+>> The respective foxtype is:
+>>1. Red Fox
+>>2. Snow Fox
+>>3. Red Fox Pup
+>>4. Snow Fox Pup
