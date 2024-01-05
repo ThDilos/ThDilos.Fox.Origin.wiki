@@ -1,23 +1,43 @@
 # Fox Sound Pack
 
 ## Aesthetic Effects
-### When Right-clicked with empty hand by another player:
+### When Right-clicked with empty hand, while you are crouching, by another player:
 1. Play fox.ambient sound
 2. Send messages to bother players
-3. The interaction has a CD of 3s
+3. Trigger the 3s interaction cooldown
+
+### When Right-clicked with empty hand, while you are crouching, by another player who is also crouching:
+1. Play cat.purr sound
+2. Trigger the 3s interaction cooldown
+
+### When interaction on the above 2 senario, but you are not crouching:
+1. Play fox.aggro sound
+2. Trigger the 3s interaction cooldown
 
 ### Play Fox Sounds:
 * Play fox.death when death
 * Play fox.hurt when hurt
 * Play fox.eat when eat
 * Play fox.aggro when eat disliked food ([nerfed food](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#unique-taste))
-* Play fox.sleep when sleeping
 * Play fox.ambient when wakeing up
+
+### When hit by a stick:
+1. Play bonk sound
+2. If bonked too much, become a xylophone, reset after 1.5s
+
+### When you are not moving for 1 irl minute, or go to sleep:
+Enter the [Sleepin] Mode
+
+### The [Sleepin] Mode:
+1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
+2. Become invisible
+3. The Fox facing direction is linked to your own facing direction
+4. Exit this mode by moving or getting out of bed
 
 ---
 
 ## Trivia
-I have no idea whether the Boop interaction even works, I got no one to test with lmao. Plz comment if it actually doesn't work
+I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
 
 ---
 
