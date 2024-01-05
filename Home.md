@@ -32,7 +32,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 ## Trigger Available
 > Change Fox displayed when entering [Sleepin] Mode with /trigger foxtype
 >> The respective foxtype is:
->>1. Red Fox
->>2. Snow Fox
->>3. Red Fox Pup
->>4. Snow Fox Pup
+>>0. Red Fox
+>>1. Snow Fox
+>>2. Red Fox Pup
+>>3. Snow Fox Pup
