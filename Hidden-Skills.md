@@ -4,7 +4,7 @@
 ### When Right-clicked with empty hand by another player:
 1. Play fox.ambient sound
 2. Send messages to bother players
-3. The interaction has a CD of 3s\
+3. The interaction has a CD of 3s
 
 ### Play Fox Sounds:
 * Play fox.death when death
