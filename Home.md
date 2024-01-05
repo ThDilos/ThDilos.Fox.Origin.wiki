@@ -30,7 +30,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >3. In case some power breaks and can't be fixed by exit and re-enter the world, reset everything with /function thorigins:reset_all
 
 ## Trigger Available
-> Change Fox displayed when entering [Sleepin] Mode with /trigger foxtype
+> Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin] Mode with /trigger foxtype
 >> The respective foxtype is:
 >>0. Red Fox [Default]
 >>1. Snow Fox
