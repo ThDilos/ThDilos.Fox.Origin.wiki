@@ -1,5 +1,9 @@
 # Fox Sound Pack
 
+## Functions
+### Sound Control System
+Manage whether the individual sound in all powers are played. Change with the [Fox(es) Settings]
+
 ## Aesthetic Effects
 ### When Right-clicked with empty hand, while you are crouching, by another player:
 1. Play fox.ambient sound
@@ -17,6 +21,7 @@
 
 ### Play Fox Sounds:
 * Play fox.death when death
+* Play fox.sleep when sleep (Available when [Sleepin Mode] is disabled)
 * Play fox.hurt when hurt
 * Play fox.eat when eat
 * Play fox.aggro when eat disliked food ([nerfed food](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#unique-taste))
@@ -24,7 +29,7 @@
 
 ### When hit by a stick:
 1. Play bonk sound
-2. If bonked too much, become a xylophone, reset after 1.5s or looping through the whole score
+2. If bonked too much, become a xylophone, reset after 1.5s or looping through the whole score. Remain Crouching to hide fox.hurt sound
 
 ### When you are not moving for 1 irl minute, or go to sleep:
 Enter the [Sleepin] Mode
@@ -34,11 +39,15 @@ Enter the [Sleepin] Mode
 2. Become invisible
 3. The Fox facing direction is linked to your own facing direction
 4. Exit this mode by moving or getting out of bed
+5. Press [Sprint](Default Ctrl) to quickly enter the [Sleepin Mode]
+6. During [Sleepin Mode], press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
+7. Base exhaustion speed is returned to normal
 
 ---
 
 ## Trivia
-I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
+1. In No CD cheat, the interaction cooldown is gone, should be, idk. cuz:
+2. I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
 
 ---
 
@@ -49,7 +58,7 @@ I have no idea whether these interactions even work, I got no one to test with l
 Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
 ### Haxx!:
 Provide supports for the internal no CD cheats. Activate with /function thorigins:no_cd_cheat\
-Upon Enabling, CDs and Max Jump Count for Active Skill [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce) is repeatly resetted
+Upon Enabling, CDs and Max Jump Count for Active Skill [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce) is repeatly resetted. Along with some features affecting other powers, which can be found in the respective trivia section.
 ### OP-Level Balancer:
 Provide supports for the internal OP Level Adjustor.\
 Default OP Level is at 4. There are 5 pre-setted OP Level, the higher the level the more damage the active skills will deal. Change the level with /function thorigins:change_op_lvl
@@ -62,4 +71,4 @@ You can change \<Value\> between 0 to 100000. Set it to 0 will completely nullif
 # Loadin
 
 ## Functions:
-Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To provide support for the Extended mod, not affecting game play.
+Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended mod, not affecting game play.
