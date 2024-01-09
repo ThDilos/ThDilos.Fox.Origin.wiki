@@ -162,6 +162,7 @@ Bone icon HUD per hit.
 1. If you are low in hunger, and there are no stable sources of food nearby, try to get food point with this Skill and Active Skill Pounce earlier. Otherwise, if you are very low in hunger, that your damage is not high enough to trigger the extra strike, your chance of surviving will become very slim.
 2. You can still move around while being invisible, it's meant for you to find the optimal angle of attacking :3
 3. If you have No CD cheats ON, your extra strike will be triggered every 4 ticks repeatly until the target dies. Sneak when striking to mercy them. Or do /tag @e[tag=death_by_foxie] remove death_by_foxie
+4. The extra strike effect below 1.19.4 is delayed by 10 ticks instead of 4, as the bypasses cooldown can't be achieved by me.
 
 ---
 
