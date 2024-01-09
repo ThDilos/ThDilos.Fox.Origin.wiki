@@ -9,7 +9,9 @@
 
 ## Trivia
 1. Jump boost I & II will raise the threshold of fall damage ignoring, at 48 blocks at Jumpboost I and 72 blocks at Jumpboost II
-2. If you chain your first and second pounce directly towards the sky, you can jump higher than 24 blocks, which would be lethal if you don't crouch
+2. If jump boost is set to infinity duration, the above feature is gone. Because Origin can only detect duration up to 2147483647
+3. If you chain your first and second pounce directly towards the sky, you can jump higher than 24 blocks, which would be lethal if you don't crouch
+4. If No CD Cheat is enabled, the fall damage will be completely ignored
 
 ---
 
