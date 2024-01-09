@@ -154,12 +154,14 @@ Bone icon HUD per hit.
 1. Dust_color_transition Particles (Red colored)
 2. Play fox.eat sound
 3. Play zombie.break_wooden_door sound
+4. Sway main hand if not holding an item; Sway another hand if holding an item
 
 ---
 
 ## Trivia
 1. If you are low in hunger, and there are no stable sources of food nearby, try to get food point with this Skill and Active Skill Pounce earlier. Otherwise, if you are very low in hunger, that your damage is not high enough to trigger the extra strike, your chance of surviving will become very slim.
 2. You can still move around while being invisible, it's meant for you to find the optimal angle of attacking :3
+3. If you have No CD cheats ON, your extra strike will be triggered every 4 ticks repeatly until the target dies. Sneak when striking to mercy them. Or do /tag @e[tag=death_by_foxie] remove death_by_foxie
 
 ---
 
