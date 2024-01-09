@@ -57,7 +57,7 @@ Enter the [Sleepin] Mode
 ### Fear Recorder:
 Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
 ### Haxx!:
-Provide supports for the internal no CD cheats. Activate with /function thorigins:no_cd_cheat\
+Provide supports for the internal no CD cheats. Activate in the [Fox(es) Settings]: /function thorigins:fox_setting\
 Upon Enabling, CDs and Max Jump Count for Active Skill [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce) is repeatly resetted. Along with some features affecting other powers, which can be found in the respective trivia section.
 ### OP-Level Balancer:
 Provide supports for the internal OP Level Adjustor.\
