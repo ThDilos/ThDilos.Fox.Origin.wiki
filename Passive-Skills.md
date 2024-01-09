@@ -36,6 +36,11 @@
 
 ---
 
+##Trivia
+The "Right-click to get fox item" is not avaiable to Version 1.18.2
+
+---
+
 # Fluffy
 
 ## Core Effects
@@ -78,6 +83,7 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 ## Trivia
 1. This skill is highly aesthetic
 2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
+3. The Snow Fall detection is not included in Version 1.18.2
 
 ---
 
