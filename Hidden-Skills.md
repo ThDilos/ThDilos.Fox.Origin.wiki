@@ -4,6 +4,12 @@
 ### Sound Control System
 Manage whether the individual sound in all powers are played. Change with the [Fox(es) Settings]
 
+### Fox Hat
+Aim at a fox within 3 blocks, press [SaveToolbarActivator](Default C) to put it on your head, and
+1. It will always look at your direction
+2. It is invulnerable against fall damage
+3. Press [SaveToolbarActivator](Default C) again to release it
+
 ## Aesthetic Effects
 ### When Right-clicked with empty hand, while you are crouching, by another player:
 1. Play fox.ambient sound
@@ -31,23 +37,25 @@ Manage whether the individual sound in all powers are played. Change with the [F
 1. Play bonk sound
 2. If bonked too much, become a xylophone, reset after 1.5s or looping through the whole score. Remain Crouching to hide fox.hurt sound
 
-### When you are not moving for 1 irl minute, or go to sleep:
+### When you are not moving for 1 irl minute, or go to sleep, or press [Sprint](Default Ctrl):
 Enter the [Sleepin] Mode
 
 ### The [Sleepin] Mode:
 1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
 2. Become invisible
-3. The Fox facing direction is linked to your own facing direction
-4. Exit this mode by moving or getting out of bed
-5. Press [Sprint](Default Ctrl) to quickly enter the [Sleepin Mode]
-6. During [Sleepin Mode], press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
-7. Base exhaustion speed is returned to normal
+3. Press [Sprint](Default Ctrl) to quickly enter the [Sleepin Mode]
+4. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
+5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
+6. Base exhaustion speed is returned to normal
 
 ---
 
 ## Trivia
 1. In No CD cheat, the interaction cooldown is gone, should be, idk. cuz:
 2. I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
+3. During [Sleepin Mode], your size is changed to the fox. You can sneak into 1-block hole with this feature
+4. During [Sleepin Mode], the fox will follow your shake and invisibility from skill Hunt
+5. Your first 3 entering of [Sleepin Mode] will activate a tutorial telling you the keybinds
 
 ---
 
