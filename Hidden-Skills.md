@@ -1,5 +1,7 @@
 # Fox Sound Pack
 
+ID: ["thorigins:thsound"]
+
 ## Functions
 ### Sound Control System
 Manage whether the individual sound in all powers are played. Change with the [Fox(es) Settings]
@@ -61,6 +63,8 @@ Enter the [Sleepin] Mode
 
 # ThTrackers
 
+ID: ["thorigins:thtrackers"]
+
 ## Functions:
 ### Fear Recorder:
 Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
@@ -78,5 +82,7 @@ You can change \<Value\> between 0 to 100000. Set it to 0 will completely nullif
 
 # Loadin
 
+ID: ["thorigins:loadin"]
+
 ## Functions:
-Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended mod, not affecting game play.
+Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended mod, not affecting game play
