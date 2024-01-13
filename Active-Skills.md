@@ -6,6 +6,7 @@
 
 # Pounce
 
+ID: ["thorigins:thdash"]\
 **Key**: Primary skill key (Default G)\
 **Cooldown**: 1.5s
 
@@ -83,6 +84,8 @@ A blue(Northeast) or less blue-ish(Southwest) screen overlay
 ---
 
 # Hunt
+
+ID: ["thorigins:thhunt"]\
 **Key**: Sneaking (Default Shift)\
 **Cooldown**: None\
 **Activation**: Double tap [Sneaking key] and Hold it at the second time
@@ -168,6 +171,7 @@ Bone icon HUD per hit.
 
 # Mouth Pouch
 
+ID: ["thorigins:thstorage"]\
 **Key**: Secondary skill key (Default Key does not exists, needs to be changed in the setting)\
 **Cooldown**: None
 
