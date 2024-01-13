@@ -1,5 +1,7 @@
 # Agility
 
+ID: ["thorigins:thswift"]
+
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 140%
 2. Ignore fall damage if your fall distance < 24
@@ -16,6 +18,8 @@
 ---
 
 # Foxiality
+
+ID: ["thorigins:thfoxiality"]
 
 ## Core Effects
 1. Permanent Night Vision with strength 0.5
@@ -44,6 +48,8 @@
 ---
 
 # Fluffy
+
+ID: ["thorigins:thfluffy"]
 
 ## Core Effects
 1. Received Fire damage increases to 150%
@@ -91,6 +97,8 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 
 # Smol
 
+ID: ["thorigins:thsmol"]
+
 ## Core Effects
 1. Shrink to 70% of Normal Size
 2. Max Health reduces to 8 hearts
@@ -99,6 +107,8 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 ---
 
 # Unique Taste
+
+ID: ["thorigins:thfood"]
 
 ## Core Effects
 1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 16 extra saturations
@@ -124,6 +134,8 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 
 # Fast Paced
 
+ID: ["thorigins:thhunger"]
+
 ## Core Effects
 1. When foodlevel > 6, the base exhaustion speed increases to 150%
 2. Attack speed increases to 125%
@@ -144,6 +156,8 @@ The 3rd effect is considered the biggest nerf of this origin (by me). You'll hav
 ---
 
 # Timidity
+
+ID: ["thorigins:thshy"]
 
 ## Core Effects
 When meeting certain conditions, apply "Fear" effect **Every Tick**
@@ -187,6 +201,8 @@ Spawn dust_color_transition particle (Red colored), Crouch to hide it.
 ---
 
 # Weak
+
+ID: ["thorigins:thweak"]
 
 ## Core Effects
 1. Cannot use shield
