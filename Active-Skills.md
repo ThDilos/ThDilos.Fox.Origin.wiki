@@ -6,7 +6,7 @@
 
 # Pounce
 
-ID: ["thorigins:thdash"]\
+ID: ["thorigins:fox/thdash"]\
 **Key**: Primary skill key (Default G)\
 **Cooldown**: 1.5s
 
@@ -42,7 +42,7 @@ The Second pounce CD is refreshed instantly. Allowing you to quickly pounce amon
 If you are in the hunting phase, from **Active Skill [Hunt]**, your pouncing attack will be guaranteed to trigger the **_extra strike_**.
 
 ### Magnetoreception:
-If you are in the hunting period and staying invisible, and facing Northeast (y_rotation=-160.-135) or Southwest (y_rotation=-340..-315)\
+If you are in the hunting period, and facing Northeast (y_rotation=-160.-135) or Southwest (y_rotation=-340..-315)\
 Your next pounce in this direction will have additional effects of:
 1. Your attack damage further increases by 25%(Northeast) or 15%(Southwest)
 2. Your reach further increases by 20%
@@ -80,6 +80,40 @@ A blue(Northeast) or less blue-ish(Southwest) screen overlay
 1. Jump boost I & II effects will affect the strength of pouncing
 2. You cannot use pounce to fly infinitely with elytra. You have to land to replenish the amount of pounces you can initiate
 3. The 2 Cooldown HUDs have different meaning. The lightning-shaped HUD means you can use the pounce one more time, while the another HUD means you can't
+
+---
+
+# Foxify
+
+ID: ["thorigins:fox/thfoxify"]\
+**Key**: Sprinting (Default Ctrl) / SaveToolbarActivator (Default C)
+**Activation**: Crouch and press [Sprinting key] / Aim at a fox and press [SaveToolbarActivator]
+
+---
+
+## Core Effects
+### Fox Hat
+Aim at a fox within 3 blocks, press [SaveToolbarActivator](Default C) to put it on your head, and
+1. It will always look at your direction
+2. It is invulnerable against fall damage
+3. Press [SaveToolbarActivator](Default C) again to release it
+
+### The [Sleepin] Mode
+When you are not moving for 1 irl minute, or go to sleep, or press [Sprint](Default Ctrl):
+Enter the [Sleepin] Mode:
+1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
+2. Become invisible
+3. Press [Sprint](Default Ctrl) to quickly enter the [Sleepin Mode]
+4. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
+5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
+6. Base exhaustion speed is returned to normal
+
+---
+
+## Trivia
+1. During [Sleepin Mode], your size is changed to the fox. You can sneak into 1-block hole with this feature
+2. During [Sleepin Mode], the fox will follow your shake and invisibility from skill Hunt
+3. Your first 3 entering of [Sleepin Mode] will activate a tutorial telling you the keybinds
 
 ---
 
