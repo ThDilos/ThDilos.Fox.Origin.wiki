@@ -1,5 +1,5 @@
 # Sleepin Fox
-ID: ["thorigins:thsleepin_fox"]
+ID: ["thorigins:fox/thsleepin_fox"]
 
 ---
 
@@ -10,10 +10,21 @@ Used to synchronize shaking, invisibility, and apply damage to you when hit by w
 ---
 
 # Hat fox
-ID: ["thorigins:thhat"]
+ID: ["thorigins:fox/thhat"]
 
 ---
 
 ## Core Effects
 This skill is given to the fox you put on your head\
 Used to ignore fall damage, and implement part of the fail-safe mechanism. The power is self-removed when the fox is no longer riding
+
+---
+
+# Fox Trust
+ID: ["thorigins:fox/thfoxie_trust"]
+
+---
+
+## Core Effects
+This skill is given to the wild fox you met the first time\
+Used to add your UUID into their Trusted nbt. The power is self-removed after a few ticks
