@@ -1,6 +1,6 @@
 # Agility
 
-ID: ["thorigins:thswift"]
+ID: ["thorigins:fox/thswift"]
 
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 140%
@@ -19,28 +19,29 @@ ID: ["thorigins:thswift"]
 
 # Foxiality
 
-ID: ["thorigins:thfoxiality"]
+ID: ["thorigins:fox/thfoxiality"]
 
 ## Core Effects
 1. Permanent Night Vision with strength 0.5
 2. Damage against natural preys (Chickens + Rabbits + All Fishes + Turtles) increased to 400%
 3. Ignore Berry Bushes (Damage and Slowness)
-4. Anger Wolves in 18 block radius
-5. Anger Polar bears in 16 blocks radius
-6. Foxes in 16 block radius will trust you
-7. Right-click a fox with empty hand to drop the item it is holding
-8. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
-9. Unable to fall asleep when:
+4. Press Jump to climb up powder snow
+5. Anger Wolves in 18 block radius
+6. Anger Polar bears in 16 blocks radius
+7. Foxes in 16 block radius will trust you
+8. Right-click a fox with empty hand to drop the item it is holding
+9. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
+10. Unable to fall asleep when:
 >1. Not under shade (exposed to sky)
 >2. There are fear factors nearby (From Passive Skill Timidity)
 >3. When during Hunt Phase (From Active Skill Hunt)
-10. Your damage against Merling and Avian origins increased to 115% (Mannually give something tag "foxie_prey" will add that entity to this group)
-11. Damage you receive from Blazeborn origins increased to 115% (Mannually give something tag "foxie_predator" will add that entity to this group)
-12. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
+11. Your damage against Merling and Avian origins increased to 115% (Mannually give something tag "foxie_prey" will add that entity to this group)
+12. Damage you receive from Blazeborn origins increased to 115% (Mannually give something tag "foxie_predator" will add that entity to this group)
+13. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
 
 ---
 
-##Trivia
+## Trivia
 1. The "Right-click to get fox item" is not avaiable to Version 1.18.2
 2. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
 3. Foxes will only trust the first fox origin player they've met. Potentially allowing the bred fox to still trust their owner?
@@ -49,14 +50,13 @@ ID: ["thorigins:thfoxiality"]
 
 # Fluffy
 
-ID: ["thorigins:thfluffy"]
+ID: ["thorigins:fox/thfluffy"]
 
 ## Core Effects
 1. Received Fire damage increases to 150%
 2. Invulnerable to freezing damage (Unless your upper body is in rain)
-3. Press Jump to climb up powder snow
-4. When in rain for 5s / in water for 0.2s trigger soaked effect
-5. When in the snowfall for 5s / in powder snow for 0.5s trigger snowed effect
+3. When in rain for 5s / in water for 0.2s trigger soaked effect
+4. When in the snowfall for 5s / in powder snow for 0.5s trigger snowed effect
 
 **Soaked Effect**:
 Reduce Movement speed by 20% (Avoid by wearing armors with total water_protection level > 4)
@@ -97,7 +97,7 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 
 # Smol
 
-ID: ["thorigins:thsmol"]
+ID: ["thorigins:fox/thsmol"]
 
 ## Core Effects
 1. Shrink to 70% of Normal Size
@@ -108,7 +108,7 @@ ID: ["thorigins:thsmol"]
 
 # Unique Taste
 
-ID: ["thorigins:thfood"]
+ID: ["thorigins:fox/thfood"]
 
 ## Core Effects
 1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 16 extra saturations
@@ -134,7 +134,7 @@ ID: ["thorigins:thfood"]
 
 # Fast Paced
 
-ID: ["thorigins:thhunger"]
+ID: ["thorigins:fox/thhunger"]
 
 ## Core Effects
 1. When foodlevel > 6, the base exhaustion speed increases to 150%
@@ -157,7 +157,7 @@ The 3rd effect is considered the biggest nerf of this origin (by me). You'll hav
 
 # Timidity
 
-ID: ["thorigins:thshy"]
+ID: ["thorigins:fox/thshy"]
 
 ## Core Effects
 When meeting certain conditions, apply "Fear" effect **Every Tick**
@@ -177,6 +177,7 @@ When meeting certain conditions, apply "Fear" effect **Every Tick**
 * Spawn of Lightning
 * Current Health is less than 3 hearts
 * In the Nether / In the End
+* 18 blocks near an entity with tag "foxiefear" but without tag "foxietrust"
 
 ---
 
@@ -202,7 +203,7 @@ Spawn dust_color_transition particle (Red colored), Crouch to hide it.
 
 # Weak
 
-ID: ["thorigins:thweak"]
+ID: ["thorigins:fox/thweak"]
 
 ## Core Effects
 1. Cannot use shield
