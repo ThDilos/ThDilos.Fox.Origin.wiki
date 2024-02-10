@@ -103,7 +103,7 @@ When you are not moving for 1 irl minute, or go to sleep, or press [Sprint](Defa
 Enter the [Sleepin] Mode:
 1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
 2. Become invisible
-3. Press [Sprint](Default Ctrl) to quickly enter the [Sleepin Mode]
+3. Press [Sprint](Default Ctrl) while crouching to quickly enter the [Sleepin Mode]
 4. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
 5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
 6. Base exhaustion speed is returned to normal
@@ -119,7 +119,7 @@ Enter the [Sleepin] Mode:
 
 # Hunt
 
-ID: ["thorigins:thhunt"]\
+ID: ["thorigins:fox/thhunt"]\
 **Key**: Sneaking (Default Shift)\
 **Cooldown**: None\
 **Activation**: Double tap [Sneaking key] and Hold it at the second time
@@ -205,7 +205,7 @@ Bone icon HUD per hit.
 
 # Mouth Pouch
 
-ID: ["thorigins:thstorage"]\
+ID: ["thorigins:fox/thstorage"]\
 **Key**: Secondary skill key (Default Key does not exists, needs to be changed in the setting)\
 **Cooldown**: None
 
