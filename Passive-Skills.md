@@ -35,14 +35,14 @@ ID: ["thorigins:fox/thfoxiality"]
 >1. Not under shade (exposed to sky)
 >2. There are fear factors nearby (From Passive Skill Timidity)
 >3. When during Hunt Phase (From Active Skill Hunt)
-11. Your damage against Merling and Avian origins increased to 115% (Mannually give something tag "foxie_prey" will add that entity to this group)
-12. Damage you receive from Blazeborn origins increased to 115% (Mannually give something tag "foxie_predator" will add that entity to this group)
+11. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
+12. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
 13. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
 
 ---
 
 ## Trivia
-1. The "Right-click to get fox item" is not avaiable to Version 1.18.2
+1. The "Right-click to get fox item" is not available to Version 1.18.2
 2. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
 3. Foxes will only trust the first fox origin player they've met. Potentially allowing the bred fox to still trust their owner?
 
