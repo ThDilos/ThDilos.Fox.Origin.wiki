@@ -25,9 +25,8 @@ This Wiki explains all the powers and skills this origin has, in detail.
 
 
 
-## Functions Available
->1. **Fox(es) Settings: /function thorigins:fox_setting**
->2. In case some power breaks and can't be fixed by exit and re-enter the world, reset everything with /function thorigins:reset_all
+## Useful Stuffs
+[For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
 
 ## Trigger Available
 > Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin] Mode with /trigger foxtype
