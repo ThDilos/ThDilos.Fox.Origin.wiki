@@ -21,9 +21,10 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 >>1. Death Sound not triggering (Maybe Fixable)
 >>2. Fox Hat is not visible to you, but is visible to other players (UnFixable)
 >>3. No CD cheat's effect goes completely the opposite (UnFixable)
-7. Forge Lower Version [0 Star]
->A lot of stuff will go wild here, extremely not recommended\
->Most of the powers will not be working, at all
+7. Forge Lower Version ✩✩
+>This Origin actually became playable after the recent Forge Origin update yay\
+>Please install the LATEST Forge Origin Mod for your version\
+>I havn't done much testing on these versions, but hopefully they are functional as intended
 
 
 # Some Useful Commands for Server Admins
