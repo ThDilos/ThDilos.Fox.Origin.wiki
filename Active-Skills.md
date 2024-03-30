@@ -108,6 +108,9 @@ Enter the [Sleepin] Mode:
 5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
 6. Base exhaustion speed is returned to normal
 
+### Ride Player
+Hold [SaveToolbarActivator](Default C) against a crouching player to mount on them
+
 ---
 
 ## Trivia
