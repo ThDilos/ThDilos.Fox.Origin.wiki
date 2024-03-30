@@ -27,8 +27,9 @@ This Wiki explains all the powers and skills this origin has, in detail.
 [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
 
 ## Trigger Available
-> Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin] Mode with /trigger foxtype
+> Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin Mode] with /trigger foxtype
 >> The respective foxtype is:\
+>>-1.Disable [Sleepin Mode]\
 >>0.Red Fox [Default]\
 >>1.Snow Fox\
 >>2.Red Fox Pup\
