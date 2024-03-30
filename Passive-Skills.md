@@ -30,14 +30,15 @@ ID: ["thorigins:fox/thfoxiality"]
 6. Anger Polar bears in 16 blocks radius
 7. Foxes in 16 block radius will trust you
 8. Right-click a fox with empty hand to drop the item it is holding
-9. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
-10. Unable to fall asleep when:
+9. Right-click a fox with empty hand while crouching to force them to sit
+10. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
+11. Unable to fall asleep when:
 >1. Not under shade (exposed to sky)
 >2. There are fear factors nearby (From Passive Skill Timidity)
 >3. When during Hunt Phase (From Active Skill Hunt)
-11. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
-12. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
-13. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
+12. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
+13. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
+14. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
 
 ---
 
@@ -74,7 +75,7 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 ---
 
 ## Aesthetic Effects
-### When Soaked, and not in water/under rain: (Crouch to hide effects)
+### When Soaked, and not in water/under rain, and not moving: (Crouch to hide effects)
 1. Shaking for around 1s
 2. Spawn Splash Particles
 3. Play wolf.shake sound
@@ -85,6 +86,9 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 2. Spawn Snowflake Particles
 3. Play wolf.shake sound
 4. Remove Snowed effect
+
+### If Soaked / snowed, while moving
+Gives constant water or snow particles
 
 ---
 
@@ -178,6 +182,7 @@ When meeting certain conditions, apply "Fear" effect **Every Tick**
 * Current Health is less than 3 hearts
 * In the Nether / In the End
 * 18 blocks near an entity with tag "foxiefear" but without tag "foxietrust"
+* 18 blocks near a Human / Enderian / Blazeborn / Shulk Origin Player without tag "foxietrust"
 
 ---
 
