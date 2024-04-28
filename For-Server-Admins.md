@@ -10,7 +10,7 @@ If it's not, we can only wait for the Origins Mod's updates
 >Lower Version while maintain all the powers' functionalities\
 Ideally would be as functional as the above 2, it's just that I have never done enough test on this version
 4. Fabric 1.19 - 1.19.3 ✩✩✩
->Legacy Damage Type, will affect the Extra Strike's effect only
+>Legacy Damage Type, will affect the Extra Strike's effect only\
 >Other powers ideally should stay the same
 5. Fabric 1.18.2 ✩✩✩
 >Sacrificed Snow Detection & Get Fox item Powers\
@@ -26,24 +26,35 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 >Please install the LATEST Forge Origin Mod for your version\
 >I havn't done much testing on these versions, but hopefully they are functional as intended
 
+## If you encountered any unexpected situations:
+>1. Quit and re-enter the world
+>2. If above fail, do a reset function that wipe any thing related to this origin from you /function thorigins:reset_all
+>3. If still fail, run this origin seperately with only Origins and Pehkui, and reintroduce other mods / origins to locate the incompatibility
+
+### If you encounter "Invalid Player Data" when entering the world after you chose this origin
+> You can install a "**XXL Packets**" mod that increases the packet limit.\
+> This could happen if you have too many mods that modify player data, or many origin layers(Classes, elements etc. Too many layers).\
+> I've never encountered this, but this could be a potential solution. (Raised by ***Splat*** from Origin Discord)
 
 # Some Useful Commands for Server Admins
 
 ## Fix Bad Stuffs
 **Dispose the nearest bugged sleepin fox:** 
->/kill @e[tag=sleepin,type=fox,limit=1,sort=nearest,nbt={NoAI:1b,NoGravity:1b}]
+
+    /kill @e[tag=sleepin,type=fox,limit=1,sort=nearest,nbt={NoAI:1b,NoGravity:1b}]
 
 **Dispose the nearest bugged hat fox:** 
->/kill @e[tag=hatting,type=fox,limit=1,sort=nearest,nbt={NoAI:1b}]
+
+    /kill @e[tag=hatting,type=fox,limit=1,sort=nearest,nbt={NoAI:1b}]
 
 **Remove all powers and reset Your Origins:** 
->/function thorigins:reset_all
+
+    /function thorigins:reset_all
 
 ---
 
 ## Utilities
 
-**Get the Fox Setting Book:** 
->/function thorigins:fox_setting
+**Get the Fox Setting Book:**
 
-
+    /function thorigins:fox_setting
