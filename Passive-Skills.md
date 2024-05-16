@@ -4,8 +4,9 @@ ID: ["thorigins:fox/thswift"]
 
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 140%
-2. Ignore fall damage if your fall distance < 24
-3. By crouching when falling, reduce the fall damage by 80% if you fall more or equal to 24 blocks
+2. If you sprint with empty hand, you get an additional 10% speed boost
+3. Ignore fall damage if your fall distance < 24
+4. By crouching when falling, reduce the fall damage by 80% if you fall more or equal to 24 blocks
 
 ---
 
