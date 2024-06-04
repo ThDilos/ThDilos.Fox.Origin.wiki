@@ -103,10 +103,9 @@ When you are not moving for 1 irl minute, or go to sleep, or crouching and press
 Enter the [Sleepin] Mode:
 1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
 2. Become invisible
-3. Press [Sprint](Default Ctrl) while crouching to quickly enter the [Sleepin Mode]
-4. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
-5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
-6. Base exhaustion speed is returned to normal
+3. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
+4. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
+5. Base exhaustion speed is returned to normal
 
 ### Ride Player
 Hold [SaveToolbarActivator](Default C) against a crouching player to mount on them
