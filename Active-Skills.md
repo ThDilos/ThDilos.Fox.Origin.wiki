@@ -68,7 +68,7 @@ Play Fox.bite sound
 ### When receiving damages with pounce effects applied:
 Play Fox.screech sound
 
-### When facing the right direction to trigger/continue the Magnetoreception, during the Hunt phase:
+### When facing the right direction to trigger/continue the Magnetoreception, crouching:
 Show Magnet icons (1 icon for Southwest, 2 icons for Northeast)
 
 ### When Pounced with Magnetoreception Triggered:
@@ -99,7 +99,7 @@ Aim at a fox within 3 blocks, press [SaveToolbarActivator](Default C) to put it 
 3. Press [SaveToolbarActivator](Default C) again to release it
 
 ### The [Sleepin] Mode
-When you are not moving for 1 irl minute, or go to sleep, or press [Sprint](Default Ctrl):
+When you are not moving for 1 irl minute, or go to sleep, or crouching and press [Sprint](Default Ctrl):
 Enter the [Sleepin] Mode:
 1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
 2. Become invisible
