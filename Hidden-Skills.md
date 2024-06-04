@@ -19,7 +19,14 @@ Manage whether the individual sound in all powers are played. Change with the [F
 3. Halve the timer for triggering the [Sleepin] Mode
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
-### When interaction on the above 2 senario, but you are not crouching:
+### When Right-clicked with sweet berries / glow berries, while you are crouching, by another player who is also crouching:
+1. Play fox.eat sound
+2. Trigger the 3s interaction cooldown
+3. Give the fox origin player foodpoints and saturation that equal to a berries to them
+4. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
+5. If the interactor has tag "foxiefear", give them tag "foxietrust"
+
+### When interaction on the above 3 senario, but you are not crouching:
 1. Play fox.aggro sound
 2. Trigger the 3s interaction cooldown
 
@@ -67,4 +74,4 @@ You can change \<Value\> between 0 to 100000. Set it to 0 will completely nullif
 ID: ["thorigins:fox/loadin"]
 
 ## Functions:
-Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended mod, not affecting game play
+Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended fox evolution mod, not affecting game play
