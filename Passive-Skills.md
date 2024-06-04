@@ -134,6 +134,12 @@ ID: ["thorigins:fox/thfood"]
 >>* Saturation 1
 >>* Regeneration 2
 6. All other foods, except for rotten flesh, apple, golden apple, enchanted golden apple and golden carrot will only provide half as much foodpoint and saturation as before
+7. Temporal Starving: If your food level <= 5 (2.5 bar of hunger), you will enter a state of "starving"\
+In this state, the nerfed foods will have different effects:
+>1. Provide 75% of Original Food Points
+>2. Provide NO Original Food's Saturation
+>3. Give you Hunger 1 for 5 seconds
+>4. Will not trigger the fox.aggro sound
 
 ---
 
