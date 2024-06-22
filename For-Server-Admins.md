@@ -28,7 +28,10 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 
 ## If you encountered any unexpected situations:
 >1. Quit and re-enter the world
->2. If above fail, do a reset function that wipe any thing related to this origin from you /function thorigins:reset_all
+>2. If above fail, do a reset function that wipe any thing related to this origin from you 
+>```
+>/function thorigins:reset_all 
+>```
 >3. If still fail, run this origin seperately with only Origins and Pehkui, and reintroduce other mods / origins to locate the incompatibility
 
 ### If you encounter "Invalid Player Data" when entering the world after you chose this origin
@@ -40,21 +43,22 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 
 ## Fix Bad Stuffs
 **Dispose the nearest bugged sleepin fox:** 
-
-    /kill @e[tag=sleepin,type=fox,limit=1,sort=nearest,nbt={NoAI:1b,NoGravity:1b}]
-
+```
+/kill @e[tag=sleepin,type=fox,limit=1,sort=nearest,nbt={NoAI:1b,NoGravity:1b}]
+```
 **Dispose the nearest bugged hat fox:** 
-
-    /kill @e[tag=hatting,type=fox,limit=1,sort=nearest,nbt={NoAI:1b}]
-
+```
+/kill @e[tag=hatting,type=fox,limit=1,sort=nearest,nbt={NoAI:1b}]
+```
 **Remove all powers and reset Your Origins:** 
-
-    /function thorigins:reset_all
-
+```
+/function thorigins:reset_all
+```
 ---
 
 ## Utilities
 
 **Get the Fox Setting Book:**
-
-    /function thorigins:fox_setting
+```
+/function thorigins:fox_setting
+```
