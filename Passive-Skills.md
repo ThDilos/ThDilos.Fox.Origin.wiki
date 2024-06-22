@@ -117,7 +117,7 @@ ID: ["thorigins:fox/thfood"]
 
 ## Core Effects
 1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 16 extra saturations
-2. Preys (Raw/cooked) (Chicken + Rabbit + Cod + Salmon + Tropical Fish) will now provide 2 extra foodpoints and 5 extra saturations
+2. Preys (Raw/cooked) (Chicken + Rabbit + Cod + Salmon + Tropical Fish) (a.k.a Small Creatures >:3) will now provide 2 extra foodpoints and 5 extra saturations
 3. When consumed the above foods, apply regeneration 1 for 3s. And they are edible even when you are at full hunger
 4. Raw chicken and rotten flesh will not give you negative effects
 5. When consumed Sweet berries / Glow berries:
