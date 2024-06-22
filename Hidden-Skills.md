@@ -7,29 +7,35 @@ ID: ["thorigins:fox/thsound"]
 Manage whether the individual sound in all powers are played. Change with the [Fox(es) Settings]
 
 ## Aesthetic Effects
-### When Right-clicked with empty hand, while you are crouching, by another player:
+## Interacted by another player:
+### 1. Boop
+### You are Sneaking + Interactor right click you:
 1. Play fox.ambient sound
 2. Send messages to bother players
 3. Trigger the 3s interaction cooldown
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
-### When Right-clicked with empty hand, while you are crouching, by another player who is also crouching:
+### 2. Pet
+### You are Sneaking + **Interactor is also Sneaking** + Interactor right click you:
 1. Play cat.purr sound
 2. Trigger the 3s interaction cooldown
 3. Halve the timer for triggering the [Sleepin] Mode
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
-### When Right-clicked with sweet berries / glow berries, while you are crouching, by another player who is also crouching:
+### 3. Feed
+### You are Sneaking + **Interactor is also Sneaking** + Interactor right click you **with Sweet Berries / Glow Berries**:
 1. Play fox.eat sound
 2. Trigger the 3s interaction cooldown
 3. Give the fox origin player foodpoints and saturation that equal to a berries to them
 4. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
 5. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
-### When interaction on the above 3 senario, but you are not crouching:
+### 4. No Permission >:3
+### You are not Sneaking:
 1. Play fox.aggro sound
 2. Trigger the 3s interaction cooldown
 
+## Fox Sonuds:
 ### Play Fox Sounds:
 * Play fox.death when death
 * Play fox.sleep when sleep (Available when [Sleepin Mode] is disabled)
