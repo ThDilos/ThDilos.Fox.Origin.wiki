@@ -33,7 +33,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >>0.Red Fox [Default]\
 >>1.Snow Fox\
 >>2.Red Fox Pup\
->>3.Snow Fox Pup
+>>3.Snow Fox Pup\
 >>4. [Jump back to 0]
 
 >>More than 5. Figura-Compatible Mode
