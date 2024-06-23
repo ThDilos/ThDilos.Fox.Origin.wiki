@@ -34,3 +34,11 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >>1.Snow Fox\
 >>2.Red Fox Pup\
 >>3.Snow Fox Pup
+>>4. [Jump back to 0]
+
+>>More than 5. Figura-Compatible Mode
+>>>When the [Sleepin Mode] is Triggered:
+>>>1. There is no Invisibility
+>>>2. There is no Fox summoned
+>>>3. There is no scale change to modify your hitbox
+>>>4. You will make fox.sleep sound every 3s
