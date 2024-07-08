@@ -191,6 +191,9 @@ When meeting certain conditions, apply "Fear" effect **Every Tick**
 * 18 blocks near an entity with tag "foxiefear" but without tag "foxietrust"
 * 18 blocks near a Human / Enderian / Blazeborn / Shulk Origin Player without tag "foxietrust"
 
+[Right Click] a Tamed Wolf with empty hand to give it tag 'foxie_trust', this wolf will not be feared by player with this fox origin.
+If you are hit by a wolf with that tag, the tag is removed
+
 ---
 
 ## Extra Mechanics
