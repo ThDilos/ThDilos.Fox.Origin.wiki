@@ -9,31 +9,26 @@ Manage whether the individual sound in all powers are played. Change with the [F
 ## Aesthetic Effects
 ## Interacted by another player:
 ### 1. Boop
-### You are Sneaking + Interactor right click you:
+Interactor right click you:
 1. Play fox.ambient sound
 2. Send messages to bother players
 3. Trigger the 3s interaction cooldown
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
 ### 2. Pet
-### You are Sneaking + **Interactor is also Sneaking** + Interactor right click you:
+**Interactor is Sneaking** + Interactor right click you:
 1. Play cat.purr sound
 2. Trigger the 3s interaction cooldown
 3. Halve the timer for triggering the [Sleepin] Mode
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
 ### 3. Feed
-### You are Sneaking + **Interactor is also Sneaking** + Interactor right click you **with Sweet Berries / Glow Berries**:
+**Interactor is Sneaking** + Interactor right click you **with Sweet Berries / Glow Berries**:
 1. Play fox.eat sound
 2. Trigger the 3s interaction cooldown
 3. Give the fox origin player foodpoints and saturation that equal to a berries to them
 4. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
 5. If the interactor has tag "foxiefear", give them tag "foxietrust"
-
-### 4. No Permission >:3
-### You are not Sneaking:
-1. Play fox.aggro sound
-2. Trigger the 3s interaction cooldown
 
 ## Fox Sonuds:
 ### Play Fox Sounds:
@@ -47,6 +42,7 @@ Manage whether the individual sound in all powers are played. Change with the [F
 ### When hit by a stick:
 1. Play bonk sound
 2. If bonked too much, become a xylophone, reset after 1.5s or looping through the whole score. Remain Crouching to hide fox.hurt sound
+3. If your Foxtype is set to Fox pup, the sounds played will have a higher pitch
 
 ---
 
