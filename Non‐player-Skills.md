@@ -39,14 +39,3 @@ ID: ["thorigins:fox/thforce_sit"]
 ## Core Effects
 This skill is give to the fox that you force sit using Passice Skill [Foxiality]\
 Used to auto unsit when taking damage. The power is self-removed after unsit.
-
----
-
-# Wolf Collar
-ID: ["thorigins:fox/wolf_collar"]
-
----
-
-## Core Effects
-This skill is used to tag all wolves you tamed, or wolf that you tried to tame but failed and someone tames it within the next 10 ticks (get NTR-ed lol)\
-So that fox origin players will not fear those wolves. The power is self-removed after 10 ticks or giving away the tag.
