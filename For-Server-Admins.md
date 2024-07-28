@@ -70,7 +70,7 @@ In a Nut Shell: Final Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage De
 
 ### Here is a Damage Output Data for quick reference:
 | OP Level | Max Possible Damage Multiplier | Max Possible Damage with full hunger | Max Possible Damage with No Hunger
-----|----|----|----
+:--:|----|----|----
 | 1 | 68.75 % | 47.0750 | 17.9334
 | 2 | 137.50 % | 66.2940 | 25.2396
 | 3 | 206.25 % | 85.4327 | 32.5458
