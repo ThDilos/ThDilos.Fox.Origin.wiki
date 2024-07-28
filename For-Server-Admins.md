@@ -39,6 +39,48 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 > This could happen if you have too many mods that modify player data, or many origin layers(Classes, elements etc. Too many layers).\
 > I've never encountered this, but this could be a potential solution. (Raised by ***Splat*** from Origin Discord)
 
+## If you think this Origin is dealing an unusual amount of damage
+**You can change the OP Level in the [Fox Setting Book]**
+
+In a Nut Shell: Final Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage Dealt * Hunger Factor
+
+### Detailed Calculation Step
+>These are the key Damage Modifiers that affect the damage output of this Origin 
+>1. Active Skill [Pounce]: After pounce, when falling down, the damage dealt is increased by [50% * OP Level]
+>2. Active Skill [Hunt]: Time that this skill is activated. Mid-day: increased by [6.25% * OP Level] / Mid-Night: increased by [12.5% * OP Level]
+>3. Active Skill [Hunt] + Active Skill [Pounce]: Angle of the [Pounce] during [Hunt]. North-east: increased by [6.25% * OP Level] / South-west: increased by [3.75% * OP Level]
+>4. Passive Skill [Fast-Paced]: Hunger Level of the player (From 105% to 40%)
+
+>The 3 Active Skill Damage Modifier is "multiply_base", and the Passive Skill is "multiply_total".
+
+### This is how to calculate the final damage dealt
+>For example, assume a fox origin player with _**OP Level 4 (Default)**_, _**Full Hunger (105%)**_, Pounced (50% * 4 = 200%) during Hunt in Mid-Night (12.5% * 4 = 50%) facing the North-east Direction (6.25% * 4 = 25%)\
+>The Total Damage modifier with Type "multiply_base" would be 200% + 50% + 25% = 275%\
+>The final damage would be:\
+>Final Damage Dealt = [(275% * Initial Damage Dealt) + Initial Damage Dealt] * 105%\
+>Or in short, 375% * Initial Damage Dealt * 105%
+
+>Let's try the maximum possible melee damage in Vanilla Minecraft:\
+>Vanilla Human Origin with _Strength 2_, **_crit_** an entity with a _netherite axe_ with _sharpness 5_ would deal 26.568 Damage
+
+>Then, use the above damage equation to calculate the maximum possible melee damage by this fox origin:\
+>375% * 26.568 * 105% = 104.6115
+
+>This means that, a well-prepared fox origin player can one-shot an Iron Golem (100 Health) by default (OP Level 4)
+
+### Here is a Damage Output Data for quick reference:
+| OP Level | Max Possible Damage Multiplier | Max Possible Damage with full hunger | Max Possible Damage with No Hunger
+----|----|----|----
+| 1 | 68.75 % | 47.0750 | 17.9334
+| 2 | 137.50 % | 66.2940 | 25.2396
+| 3 | 206.25 % | 85.4327 | 32.5458
+| 4 | 275.00 % | 104.6115 | 39.8520
+| 5 | 343.75 % | 123.7903 | 47.1582
+>There is also the Extra strike that deal a fixed amount of 3 damage, bypass armor, can be considered if the target has proper armor.
+
+### If you have other mods installed, that would add weapon damage in some way, it would too be magnified by the Damage multiplier
+You are suggested to tune down the OP Level by hand, or use a repeating command block if there will be multiple fox origin players.
+
 # Some Useful Commands for Server Admins
 
 ## Fix Bad Stuffs
