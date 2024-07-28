@@ -40,13 +40,13 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 > I've never encountered this, but this could be a potential solution. (Raised by ***Splat*** from Origin Discord)
 
 ## If you think this Origin is dealing an unusual amount of damage
-**You can change the OP Level in the [Fox Setting Book]**
+**You can change the OP Level in the [Fox Setting Book]**\
 
 In a Nut Shell: Final Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage Dealt * Hunger Factor
 
 ### Detailed Calculation Step
->These are the key Damage Modifiers that affect the damage output of this Origin 
->1. Active Skill [Pounce]: After pounce, when falling down, the damage dealt is increased by [50% * OP Level]
+>These are the key Damage Modifiers of this Origin 
+>1. Active Skill [Pounce]: After pounce, when falling down, the damage dealt is increased by [50% * OP Level], damage received is increased by [25% * OP Level]
 >2. Active Skill [Hunt]: Time that this skill is activated. Mid-day: increased by [6.25% * OP Level] / Mid-Night: increased by [12.5% * OP Level]
 >3. Active Skill [Hunt] + Active Skill [Pounce]: Angle of the [Pounce] during [Hunt]. North-east: increased by [6.25% * OP Level] / South-west: increased by [3.75% * OP Level]
 >4. Passive Skill [Fast-Paced]: Hunger Level of the player (From 105% to 40%)
@@ -68,6 +68,9 @@ In a Nut Shell: Final Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage De
 
 >This means that, a well-prepared fox origin player can one-shot an Iron Golem (100 Health) by default (OP Level 4)
 
+>And, if the player is hit while falling down, the damage they received is also multiplied by 200%.\
+>This also means that, they can also be one-shot by an Iron Golem even with a full set of Plain Iron Armor
+
 ### Here is a Damage Output Data for quick reference:
 | OP Level | Max Possible Damage Multiplier | Max Possible Damage with full hunger | Max Possible Damage with No Hunger
 :--:|----|----|----
@@ -81,6 +84,7 @@ In a Nut Shell: Final Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage De
 ### If you have other mods installed, that would add weapon damage in some way, it would too be magnified by the Damage multiplier
 You are suggested to tune down the OP Level by hand, or use a repeating command block if there will be multiple fox origin players.
 
+This fox origin actually has a steep learning curve, the above damage can only be achieved if the player has played this origin for long enough. Do consider this while adjusting OP Level
 # Some Useful Commands for Server Admins
 
 ## Fix Bad Stuffs
