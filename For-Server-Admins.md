@@ -42,7 +42,7 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 ## If you think this Origin is dealing an unusual amount of damage
 **You can change the OP Level in the [Fox Setting Book]**
 
-In a Nut Shell: Final Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage Dealt * Hunger Factor
+In a Nut Shell: Max Possible Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage Dealt * Hunger Factor
 
 ### Detailed Calculation Step
 >These are the key Damage Modifiers of this Origin 
