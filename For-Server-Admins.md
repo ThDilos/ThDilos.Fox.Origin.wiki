@@ -89,6 +89,15 @@ In a Nut Shell: Max Possible Damage Dealt = (1 + 0.6875 * OP Level) * Initial Da
 You are suggested to tune down the OP Level by hand, or use a repeating command block if there will be multiple fox origin players.
 
 This fox origin actually has a steep learning curve, the above damage can only be achieved if the player has played this origin for long enough. Do consider this while adjusting OP Level
+
+### If you are looking for even more precised OP Level Control
+>The Resource of OP Level is fox/thtrackers_op_lvl (Default 400, min 0, max 100000)\
+>Translate into OP Level is (op_lvl / 100)\
+>You can use /resource set command to change the op_lvl in precise manner\
+>For example:\
+>Setting op_lvl to 0 will leave the player with only a 105% Hunger based damage modifier\
+>While Setting op_lvl to 100000 (OP Level 1000) will allow the player to one-shot nearly anything (Max Possible 19206.6714 dmg)
+
 # Some Useful Commands for Server Admins
 
 ## Fix Bad Stuffs
