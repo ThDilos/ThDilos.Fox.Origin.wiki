@@ -25,7 +25,11 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 >This Origin actually became playable after the recent Forge Origin update yay\
 >Please install the LATEST Forge Origin Mod for your version\
 >I havn't done much testing on these versions, but hopefully they are functional as intended
-
+8. 1.21 ?
+>There is a huge change in the Origins Mod, no backwards-compatibility\
+>Never tested but I guess it would break completely\
+>I would wait until the mod is officially released for 1.21\
+>But if yall want, I can try to do the update integration earlier :3
 ## If you encountered any unexpected situations:
 >1. Quit and re-enter the world
 >2. If above fail, do a reset function that wipe any thing related to this origin from you 
