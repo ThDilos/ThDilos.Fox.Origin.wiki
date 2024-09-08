@@ -14,7 +14,6 @@ ID: ["thorigins:fox/thswift"]
 1. Jump boost I & II will raise the threshold of fall damage ignoring, at 48 blocks at Jumpboost I and 72 blocks at Jumpboost II
 2. If jump boost is set to infinity duration, the above feature is gone. Because Origin can only detect duration up to 2147483647
 3. If you chain your first and second pounce directly towards the sky, you can jump higher than 24 blocks, which would be lethal if you don't crouch
-4. If No CD Cheat is enabled, the fall damage will be completely ignored
 
 ---
 
@@ -29,24 +28,22 @@ ID: ["thorigins:fox/thfoxiality"]
 4. Press Jump to climb up powder snow
 5. Anger Wolves in 18 block radius
 6. Anger Polar bears in 16 blocks radius
-7. Foxes in 16 block radius will trust you
-8. Right-click a fox with empty hand to drop the item it is holding
-9. Right-click a fox with empty hand while crouching to force them to sit
-10. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
-11. Unable to fall asleep when:
+7. Wolves and Polar bears do 2x damages to you
+8. Foxes in 16 block radius will trust you
+9. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
+10. Unable to fall asleep when:
 >1. Not under shade (exposed to sky)
 >2. There are fear factors nearby (From Passive Skill Timidity)
 >3. When during Hunt Phase (From Active Skill Hunt)
-12. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
-13. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
-14. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
+11. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
+12. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
+13. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
 
 ---
 
 ## Trivia
 1. The "Right-click to get fox item" is not available to Version 1.18.2
 2. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
-3. Foxes will only trust the first fox origin player they've met. Potentially allowing the bred fox to still trust their owner?
 
 ---
 
@@ -55,7 +52,7 @@ ID: ["thorigins:fox/thfoxiality"]
 ID: ["thorigins:fox/thfluffy"]
 
 ## Core Effects
-1. Received Fire damage increases to 150%
+1. Received Fire and explosion damage increases to 150%
 2. Invulnerable to freezing damage (Unless your upper body is in rain)
 3. When in rain for 5s / in water for 0.2s trigger soaked effect
 4. When in the snowfall for 5s / in powder snow for 0.5s trigger snowed effect
@@ -65,13 +62,6 @@ Reduce Movement speed by 20% (Avoid by wearing armors with total water_protectio
 
 **Snowed Effect**:
 None, purely aesthetic
-
----
-
-## Extra Mechanics
-### Evaporation:
-When no longer in rain, in water, powder snow and snowfall, remove wetness and snowness counter (used for soaked and snowed effects) by 1 per second\
-When light level > 12, on magma block or exposed to the sun, the wetness and snowness counter is remove at 5 per second instead
 
 ---
 
@@ -116,7 +106,7 @@ ID: ["thorigins:fox/thsmol"]
 ID: ["thorigins:fox/thfood"]
 
 ## Core Effects
-1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 16 extra saturations
+1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 8 extra saturations
 2. Preys (Raw/cooked) (Chicken + Rabbit + Cod + Salmon + Tropical Fish) (a.k.a Small Creatures >:3) will now provide 2 extra foodpoints and 5 extra saturations
 3. When consumed the above foods, apply regeneration 1 for 3s. And they are edible even when you are at full hunger
 4. Raw chicken and rotten flesh will not give you negative effects
@@ -222,5 +212,9 @@ ID: ["thorigins:fox/thweak"]
 
 ## Core Effects
 1. Cannot use shield
-2. Cannot equip armors that are heavier than iron armors
+2. Equipping armors that are heavier than iron armors will give you weakness and slowness
 3. Use up air twice as fast as normal when under water
+4. Mace will:
+>1. Holding it will give you slowness
+>2. Its damage is reduced by 82.5%
+>3. You will have chance to receive 10 damages / receive 50 damages / drop your main and off hand / nothing happen if you do >= 50 damages with it
