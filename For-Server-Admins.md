@@ -1,4 +1,6 @@
 # Note
+**To change the changable settings about this origin, open the .jar or .zip file and there is a file named "For Server Admin". Open it with Text Editor and follow the instructions.**
+
 **This origin is best to be used in Fabric 1.20.1**\
 If I am to rank the "functionality" of this origin in different versions:
 1. Fabric 1.20.1 ✩✩✩✩✩
@@ -25,11 +27,10 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 >This Origin actually became playable after the recent Forge Origin update yay\
 >Please install the LATEST Forge Origin Mod for your version\
 >I havn't done much testing on these versions, but hopefully they are functional as intended
-8. 1.21 ?
+8. 1.21 ✩✩✩✩
 >There is a huge change in the Origins Mod, no backwards-compatibility\
->Never tested but I guess it would break completely\
->I would wait until the mod is officially released for 1.21\
->But if yall want, I can try to do the update integration earlier :3
+>I did an integration for 1.21 already,but not fully tested. 
+>Might break in later version cuz Origins is still in Alpha when I did the integration.
 ## If you encountered any unexpected situations:
 >1. Quit and re-enter the world
 >2. If above fail, do a reset function that wipe any thing related to this origin from you 
@@ -44,7 +45,7 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 > I've never encountered this, but this could be a potential solution. (Raised by ***Splat*** from Origin Discord)
 
 ## If you think this Origin is dealing an unusual amount of damage
-**You can change the OP Level in the [Fox Setting Book]**
+**You can change the OP Level in the [Universal Settings]**
 
 In a Nut Shell: Max Possible Damage Dealt = (1 + 0.6875 * OP Level) * Initial Damage Dealt * Hunger Factor
 
@@ -91,12 +92,12 @@ You are suggested to tune down the OP Level by hand, or use a repeating command 
 This fox origin actually has a steep learning curve, the above damage can only be achieved if the player has played this origin for long enough. Do consider this while adjusting OP Level
 
 ### If you are looking for even more precised OP Level Control
->The Resource of OP Level is fox/thtrackers_op_lvl (Default 400, min 0, max 100000)\
->Translate into OP Level is (op_lvl / 100)\
->You can use /resource set command to change the op_lvl in precise manner\
+>The Resource of OP Level is fox/universal_settings_opness (Default 400, min 0, max 100000)\
+>Translate into OP Level is (opness / 100)\
+>You can use /resource set command to change the opness in precise manner\
 >For example:\
->Setting op_lvl to 0 will leave the player with only a 105% Hunger based damage modifier\
->While Setting op_lvl to 100000 (OP Level 1000) will allow the player to one-shot nearly anything (Max Possible 19206.6714 dmg)
+>Setting opness to 0 will leave the player with only a 105% Hunger based damage modifier\
+>While Setting opness to 100000 (OP Level 1000) will allow the player to one-shot nearly anything (Max Possible 19206.6714 dmg)
 
 # Some Useful Commands for Server Admins
 
@@ -115,9 +116,4 @@ This fox origin actually has a steep learning curve, the above damage can only b
 ```
 ---
 
-## Utilities
-
-**Get the Fox Setting Book:**
-```
-/function thorigins:fox_setting
-```
+## Feel free to reach out to my Discord if you have any questions :3
