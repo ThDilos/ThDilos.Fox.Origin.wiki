@@ -47,8 +47,7 @@ Interactor right click you:
 ---
 
 ## Trivia
-1. In No CD cheat, the interaction cooldown is gone, should be, idk. cuz:
-2. I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
+I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
 
 ---
 
@@ -59,15 +58,6 @@ ID: ["thorigins:fox/thtrackers"]
 ## Functions:
 ### Fear Recorder:
 Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
-### Haxx!:
-Provide supports for the internal no CD cheats. Activate in the [Fox(es) Settings]: /function thorigins:fox_setting\
-Upon Enabling, CDs and Max Jump Count for Active Skill [Pounce](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce) is repeatly resetted. Along with some features affecting other powers, which can be found in the respective trivia section.
-### OP-Level Balancer:
-Provide supports for the internal OP Level Adjustor.\
-Default OP Level is at 4. There are 5 pre-setted OP Level, the higher the level the more damage the active skills will deal. Change the level with /function thorigins:fox_setting
-
-For more precised OP-level balancing, use command /resource set \<Username\> thorigins:thtrackers_op_lvl \<Value\>\
-You can change \<Value\> between 0 to 100000. Set it to 0 will completely nullify the damage bonus of the Active Skills. The Pre-setted level are the values*100, i.e the default OP value is at 400
 
 ---
 
@@ -77,3 +67,23 @@ ID: ["thorigins:fox/loadin"]
 
 ## Functions:
 Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended fox evolution mod, not affecting game play
+
+---
+
+# Ticks
+
+ID: ["thorigins:fox/ticks"]
+
+## Functions:
+Containing ALL the ticking function of this origin, this is more performant.\
+If this power is removed, everything will break.
+
+---
+
+# Universal Settings
+
+ID: ["thorigins:fox/universal_settings"]
+
+## Functions:
+Containing some toggle-able things you can change about this Origin.\
+And the OP-Level, which is used to increase or reduce the damage output. By default it's 4
