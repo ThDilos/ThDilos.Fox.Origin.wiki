@@ -93,29 +93,31 @@ ID: ["thorigins:fox/thfoxify"]\
 
 ## Core Effects
 ### Fox Hat
-Aim at a fox within 3 blocks, press [SaveToolbarActivator](Default C) to put it on your head, and
+Aim at a fox, crouch and [Right Click] to put it on your head, and
 1. It will always look at your direction
 2. It is invulnerable against fall damage
-3. Press [SaveToolbarActivator](Default C) again to release it
+3. Press [Drop](Default Q) to release it
+
+### Fox Controller
+1. [Right-click] a fox with empty hand to drop the item it is holding
+2. Aim at a fox and press [SaveToolbarActivator] (Default C) to force them to sit
 
 ### The [Sleepin] Mode
 When you are not moving for 1 irl minute, or go to sleep, or crouching and press [Sprint](Default Ctrl):
 Enter the [Sleepin] Mode:
 1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
 2. Become invisible
-3. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
-4. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
-5. Base exhaustion speed is returned to normal
+3. Base exhaustion speed is returned to normal
 
 ### Ride Player
-Hold [SaveToolbarActivator](Default C) against a crouching player to mount on them
+Hold [SaveToolbarActivator](Default C) against a player to mount on them\
+Slime, armor stand, bee can also be riden. Ridable Entity can be changed in \data\thorigins\tags\entity_types\ridable.json
 
 ---
 
 ## Trivia
 1. During [Sleepin Mode], your size is changed to the fox. You can sneak into 1-block hole with this feature
 2. During [Sleepin Mode], the fox will follow your shake and invisibility from skill Hunt
-3. Your first 3 entering of [Sleepin Mode] will activate a tutorial telling you the keybinds
 
 ---
 
@@ -134,6 +136,7 @@ When activated, charge up a 2.5s timer. When Timer:
 1. At 0.3s, you start to turn invisible, fully invisible at 1.25s
 2. At 1.85s, you are able to see the locations of all mobs 50 blocks near you, via glowing that only you can see
 3. At 2.5s, enter the **Hunt Phase**
+If you move in this phase, the timer will run slower
 
 **Phase 2: Hunt**\
 For the next 5 seconds:
@@ -150,12 +153,13 @@ During these conditions, the timer of **Phase 1: Preparation** will be resetted:
 1. No longer sneak
 2. Use **Active Skill Pounce**
 3. Fall distance > 2
-4. Receive damage > 2
+4. Receive any damage
 5. Melee hit another mob
 
 If you are hit by anything during **Phase 2: Hunt**, the hunt phase will shrink by 0.5s
 
-After the hunt phase end, or when the extra hit is triggered, reset the hit counter to 0
+After the hunt phase end, or when the extra hit is triggered, reset the hit counter to 0\
+If you pounced at the last second, the Hunt phase will be extended until you land
 
 ---
 
@@ -200,8 +204,7 @@ Bone icon HUD per hit.
 ## Trivia
 1. If you are low in hunger, and there are no stable sources of food nearby, try to get food point with this Skill and Active Skill Pounce earlier. Otherwise, if you are very low in hunger, that your damage is not high enough to trigger the extra strike, your chance of surviving will become very slim.
 2. You can still move around while being invisible, it's meant for you to find the optimal angle of attacking :3
-3. If you have No CD cheats ON, your extra strike will be triggered every 4 ticks repeatly until the target dies. Sneak when striking to mercy them. Or do /tag @e[tag=death_by_foxie] remove death_by_foxie
-4. The extra strike effect below 1.19.4 is delayed by 10 ticks instead of 4, as the bypasses cooldown can't be achieved by me.
+3. The extra strike effect below 1.19.4 is delayed by 10 ticks instead of 4, as the bypasses cooldown can't be achieved by me.
 
 ---
 
