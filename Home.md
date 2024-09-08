@@ -22,6 +22,7 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >1. [Fox Sound Pack](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#fox-sound-pack)
 >2. [ThTrackers](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#thtrackers)
 >3. [loadin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#loadin)
+>4. [ticks]()
 
 ## Useful Stuffs
 [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
