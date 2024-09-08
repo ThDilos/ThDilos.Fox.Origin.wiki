@@ -20,14 +20,13 @@ Used to ignore fall damage, and implement part of the fail-safe mechanism. The p
 
 ---
 
-# Fox Trust
-ID: ["thorigins:fox/thfoxie_trust"]
+# Seat
+ID: ["thorigins:fox/seat"]
 
 ---
 
 ## Core Effects
-This skill is given to the wild fox you met the first time\
-Used to add your UUID into their Trusted nbt. The power is self-removed after a few ticks
+This skill is given to the armor stand summoned when you put a fox on your head
 
 ---
 
