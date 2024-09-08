@@ -27,7 +27,7 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 >This Origin actually became playable after the recent Forge Origin update yay\
 >Please install the LATEST Forge Origin Mod for your version\
 >I havn't done much testing on these versions, but hopefully they are functional as intended
-8. 1.21 ✩✩✩✩
+8. 1.21 ✩✩✩✩?
 >There is a huge change in the Origins Mod, no backwards-compatibility\
 >I did an integration for 1.21 already,but not fully tested. 
 >Might break in later version cuz Origins is still in Alpha when I did the integration.
