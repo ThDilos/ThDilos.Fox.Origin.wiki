@@ -1,6 +1,10 @@
 # The Fox Origin Power Wiki
 This Wiki explains all the powers and skills this origin has, in detail.
 
+6 Oct 2024:
+This wiki is outdated, i dont have time to make changes to it rn
+maybe come back later after a few days? :3
+
 ***
 
 ## Index
