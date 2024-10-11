@@ -21,7 +21,7 @@ When falling down (fall_distance > 0.5):
 3. Damages you receive increases to 200%
 
 During this period, you can **crouch** to temporarily nullify the 2 damage bonuses.\
-Upon landing, or inside any walkable blocks(liquid, grasses, vines etc.), the above effects are gone.
+Upon landing, or inside any movement-blocking/affecting blocks(liquid, ladders, vines etc.), the above effects are gone.
 
 This skill can only be used when food level > 0. i.e. Have at least 0.5 bar of hunger.
 
@@ -31,44 +31,44 @@ This skill can only be used when food level > 0. i.e. Have at least 0.5 bar of h
 ### Second Pounce:
 0.5s after the first pounce, before the cooldown ends, you can use this skill again for a **second pounce**.\
 The effects are exactly the same as the first pounce.\
-However, the exhaustion applied is much higher, with the value of 5.\
-And it will trigger the CD of the first pounce.
+However, the exhaustion applied is much higher, with the value of 5 (10x the first one's).\
+And it will trigger the Cooldown again.
 
 ### Killing Streak:
-If you kill a mob with the effect of pounce applied, while your second pounce CD is not ready,\
-The Second pounce CD is refreshed instantly. Allowing you to quickly pounce among enermies.
+If you kill a mob with the effect of your **second pounce**, (i.e. your second pounce's CD is not ready)\
+The Second pounce CD is refreshed instantly. Allowing you to quickly pounce among enemies.
 
 ### Hunting Pounce:
-If you are in the hunting phase, from **Active Skill [Hunt]**, your pouncing attack will be guaranteed to trigger the **_extra strike_**.
+If you are **in the hunting phase**, from **Active Skill [Hunt]**, your pouncing attack will be **guaranteed** to trigger the **_extra strike_**.
 
 ### Magnetoreception:
-If you are in the hunting period, and facing Northeast (y_rotation=-160.-135) or Southwest (y_rotation=-340..-315)\
-Your next pounce in this direction will have additional effects of:
-1. Your attack damage further increases by 25%(Northeast) or 15%(Southwest)
+If you are **in the hunting phase**, and **facing Northeast** (y_rotation=-160.-135) (2 Magnet Icons) or **Southwest** (y_rotation=-340..-315) (1 Magnet Icon)\
+Your next **pounce** in this direction will have additional effects of:
+1. Your attack damage further increases by 25% (Northeast) or 15% (Southwest)
 2. Your reach further increases by 20%
 
-However, the second pounce will cancel out the Magnetoreception Effect **if you are not facing that same range of direction when you pounce**
+Landing / initiate another pounce will end / refresh the Magnetoreception.
 
 ---
 
 ## Aesthetic Effects
 ### When use First Pounce:
 1. Spawn Snowflake Particles
-2. Play Fox.sniff sound
+2. Play **Fox.sniff** sound
 3. Trigger Cooldown HUD
 
 ### When use Second Pounce:
 1. Spawn Snowflake Particles
-2. Play Fox.ambient sound
+2. Play **Fox.ambient** sound
 3. Trigger Cooldown HUD
 
-### When strike a mob with pounce effects applied:
-Play Fox.bite sound
+### When **dealing damage** with pounce effects applied:
+Play **Fox.bite** sound
 
-### When receiving damages with pounce effects applied:
-Play Fox.screech sound
+### When **receiving damages** with pounce effects applied:
+Play **Fox.screech** sound
 
-### When facing the right direction to trigger/continue the Magnetoreception, crouching:
+### When facing the correct directions to trigger the Magnetoreception, crouching:
 Show Magnet icons (1 icon for Southwest, 2 icons for Northeast)
 
 ### When Pounced with Magnetoreception Triggered:
@@ -77,9 +77,10 @@ A blue(Northeast) or less blue-ish(Southwest) screen overlay
 ---
 
 ## Trivia
-1. Jump boost I & II effects will affect the strength of pouncing
-2. You cannot use pounce to fly infinitely with elytra. You have to land to replenish the amount of pounces you can initiate
-3. The 2 Cooldown HUDs have different meaning. The lightning-shaped HUD means you can use the pounce one more time, while the another HUD means you can't
+1. Jump boost I & II effects will affect the strength of pouncing (Highest at Jump boost II, no more...)
+2. There is a Maximum Jump Limit of 2 Pounces before you land, to prevent flying infinitely with an Elytra
+3. The 2 Cooldown HUDs for 1st and 2nd Pounces have different meaning. The lightning-shaped HUD means you can use the pounce one more time, while the another HUD means you can't.
+4. For better Forge Origin experience, there is a coyote time of 5 ticks for you to **"leave ground after pouncing"**. Meaning that: if you pounce at ground and jump within 5 ticks then hit a mob (while falling > 0.5 block), the damage bonuses still apply.
 
 ---
 
@@ -103,21 +104,33 @@ Aim at a fox, crouch and [Right Click] to put it on your head, and
 2. Aim at a fox and press [SaveToolbarActivator] (Default C) to force them to sit
 
 ### The [Sleepin] Mode
-When you are not moving for 1 irl minute, or go to sleep, or crouching and press [Sprint](Default Ctrl):
+When you are not moving for 1 irl minute, or go to sleep, or **crouch and press [Sprint] (Default Ctrl)**:
 Enter the [Sleepin] Mode:
-1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
-2. Become invisible
+1. Summon an invulnerable sleeping fox. Fox color / age depend on your foxtype value. Change with /trigger foxtype
+2. You Become invisible
 3. Base exhaustion speed is returned to normal
 
+### In [Sleepin] Mode
+1. Press [Sprint] (Default **Ctrl**) to align the fox's facing direction to your camera direction
+2. Press [SaveToolbarActivator] (Default **C**) to toggle the fox's posture between Sleeping and Sitting
+3. While the posture is sitting, the fox is always following your camera direction, similar to Fox Hat
+
 ### Ride Player
-Hold [SaveToolbarActivator](Default C) against a player to mount on them\
+Hold [SaveToolbarActivator] (Default **C**) against a player to mount on them\
 Slime, armor stand, bee can also be riden. Ridable Entity can be changed in \data\thorigins\tags\entity_types\ridable.json
+
+### If you are riding
+1. Press [Sprint] (Default **Ctrl**) will immediately enter [Sleepin] Mode
+2. Press [Swap Offhand Item] (Default **F**) to exit [Sleepin] Mode without dismounting
 
 ---
 
 ## Trivia
 1. During [Sleepin Mode], your size is changed to the fox. You can sneak into 1-block hole with this feature
 2. During [Sleepin Mode], the fox will follow your shake and invisibility from skill Hunt
+3. The invisibility from [Sleepin Mode] makes you almost completely safe, as most hostile mobs won't target you, however,
+4. Wolves and Polar bears can still anger at the Disguise Fox summoned, and
+5. If the disguise fox is damaged by wolf or polar bear, you will be reflected 6 damages (3 heart)
 
 ---
 
@@ -131,41 +144,41 @@ ID: ["thorigins:fox/thhunt"]\
 ---
 
 ## Core Effects
-**Phase 1: Preparation**\
+**Phase 1: Preparation (2.5 Seconds)**\
 When activated, charge up a 2.5s timer. When Timer:
 1. At 0.3s, you start to turn invisible, fully invisible at 1.25s
 2. At 1.85s, you are able to see the locations of all mobs 50 blocks near you, via glowing that only you can see
 3. At 2.5s, enter the **Hunt Phase**
-If you move in this phase, the timer will run slower
+If you keep moving in this phase, the timer will run slower (at 50% speed)\
+And if you unsneaked without reaching 2.5s, timer will get resetted immediately with no extra effects provided at all
 
-**Phase 2: Hunt**\
+**Phase 2: Hunt (5 Seconds)**\
 For the next 5 seconds:
-1. Your damage is increased to 125%(Not at Midnight) or 150%(at Midnight)
-2. Every third melee attack(with damage > 1) will trigger an **_extra strike_** after 4 ticks
+1. Your damage is increased to 125% (Not Midnight) or 150% (Midnight)
+2. Every third **melee** attack(with damage > 1) will trigger an **_extra strike_** after 4 ticks
 
 Effects of the extra strike:
 1. Apply 3 damage (type: thorigins:foxie_bite, pass through armor, ignore invincible frame.)
 2. Feed you 2 food points + 2 saturation point
-3. Apply Weakness I and Nausea I effect for 5 seconds to the target mob
+3. Apply Weakness I and Nausea I effect for 3 & 5 seconds to the target mob
 4. Extend the Hunt Phase by 1.5s
 
 During these conditions, the timer of **Phase 1: Preparation** will be resetted:
 1. No longer sneak
 2. Use **Active Skill Pounce**
-3. Fall distance > 2
-4. Receive any damage
+3. Fall distance > **2** (Jump to 1 block lower is fine :3)
+4. Receive ANY damage
 5. Melee hit another mob
 
-If you are hit by anything during **Phase 2: Hunt**, the hunt phase will shrink by 0.5s
+If you are hit by anything during **Phase 2: Hunt**, the hunt phase will **shrink** by 0.5s
 
-After the hunt phase end, or when the extra hit is triggered, reset the hit counter to 0\
 If you pounced at the last second, the Hunt phase will be extended until you land
 
 ---
 
 ## Extra Mechanics
 ### Fear Blocker:
-The effects from **Passive Skill Timidity** is blocked through out Phase 1 & 2
+The effects from **Passive Skill [Timidity]** is blocked through out Phase 1 & 2
 
 ### Master of Hiding:
 The wolves and polar bears will not be angered (from **Passive Skill Foxiality**) by your presence if you are invisible with this skill
@@ -181,7 +194,7 @@ Throughout Phase 1 & 2, the timer to adapt to the Nether and the End will run tw
 Show bone-shaped Timer HUD
 
 ### Glowing effect from Phase 1:
-1. Dangerous Mobs (Hostle mobs + Enderman + Wolf + Polar bear) will glow **_Red_**
+1. Dangerous Mobs (Mobs within Entity tag "danger.json") will glow **_Red_**
 2. Players will glow **_Blue_**
 3. Foxes will glow **_Green_**
 4. All other mobs will glow **_White_**
@@ -194,10 +207,10 @@ Show bone-shaped Timer HUD
 Bone icon HUD per hit.
 
 ### Extra Strike:
-1. Dust_color_transition Particles (Red colored)
+1. Spawn Dust_color_transition Particles (Red colored)
 2. Play fox.eat sound
 3. Play zombie.break_wooden_door sound
-4. Sway main hand if not holding an item; Sway another hand if holding an item
+4. Sway one hand
 
 ---
 
