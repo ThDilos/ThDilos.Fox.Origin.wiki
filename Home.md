@@ -1,10 +1,6 @@
 # The Fox Origin Power Wiki
 This Wiki explains all the powers and skills this origin has, in detail.
 
-## 6 Oct 2024:
-This wiki is outdated, i dont have time to make changes to it rn\
-maybe come back later after a few days? :3
-
 ***
 
 ## Index
@@ -29,6 +25,16 @@ maybe come back later after a few days? :3
 
 ## Useful Stuffs
 [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
+
+## Useful Commands
+### Fox Setting Book
+```
+/function thorigins:fox_setting
+```
+### Factory Reset
+```
+/function thorigins:reset_all
+```
 
 ## Trigger Available
 > Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin Mode] with /trigger foxtype
