@@ -211,3 +211,9 @@ ID: ["thorigins:fox/thweak"]
 >1. Holding it will give you slowness 5
 >2. Your damage with it is reduced by 82.5%
 >3. You will have chance to receive 10 damages / receive 50 damages / drop your main and offhand items / nothing happen if you do >= 50 damages with the mace
+
+---
+
+## Trivia
+1. All the effects of this power can be toggled On/Off in the Universal Setting file
+2. You can One Shot a full health warden without the mace nerf (With optimal damage output conditions, discussed more in [For Server Admin](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/For-Server-Admins))
