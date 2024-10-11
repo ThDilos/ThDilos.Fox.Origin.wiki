@@ -28,7 +28,7 @@ Interactor [right click] you:
 
 ### 4. Open to more suggestions :3 hmu on discord
 1. Must not collide with the above trigger
-2. E.g. Interactor uses a [Brush] to [right click] you to xxx
+2. E.g. Interactor uses a [Brush] to [right click] you to xxx that carrying out xxx actions
 
 ## Fox Sonuds:
 ### Play Fox Sounds:
