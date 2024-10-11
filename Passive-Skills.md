@@ -4,9 +4,9 @@ ID: ["thorigins:fox/thswift"]
 
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 140%
-2. If you sprint with empty hand, you get an additional 10% speed boost
+2. If you sprint with empty hand, you get an additional 10% speed boost (Run on all 4)
 3. Ignore fall damage if your fall distance < 24
-4. By crouching when falling, reduce the fall damage by 80% if you fall more or equal to 24 blocks
+4. By crouching when falling, reduce the fall damage you took by 80%
 
 ---
 
@@ -14,6 +14,7 @@ ID: ["thorigins:fox/thswift"]
 1. Jump boost I & II will raise the threshold of fall damage ignoring, at 48 blocks at Jumpboost I and 72 blocks at Jumpboost II
 2. If jump boost is set to infinity duration, the above feature is gone. Because Origin can only detect duration up to 2147483647
 3. If you chain your first and second pounce directly towards the sky, you can jump higher than 24 blocks, which would be lethal if you don't crouch
+4. I muffled the annoying fall sound in a very broken way, you might still hear it occasionally...
 
 ---
 
@@ -23,9 +24,9 @@ ID: ["thorigins:fox/thfoxiality"]
 
 ## Core Effects
 1. Permanent Night Vision with strength 0.5
-2. Damage against natural preys (Chickens + Rabbits + All Fishes + Turtles) increased to 400%
+2. Damage against natural preys (Entities listed under "prey.json" tag) increased to 400%
 3. Ignore Berry Bushes (Damage and Slowness)
-4. Press Jump to climb up powder snow
+4. Hold Jump to climb up powder snow
 5. Anger Wolves in 18 block radius
 6. Anger Polar bears in 16 blocks radius
 7. Wolves and Polar bears do 2x damages to you
@@ -42,8 +43,8 @@ ID: ["thorigins:fox/thfoxiality"]
 ---
 
 ## Trivia
-1. The "Right-click to get fox item" is not available to Version 1.18.2
-2. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
+1. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
+2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
 
 ---
 
@@ -84,9 +85,7 @@ Gives constant water or snow particles
 ---
 
 ## Trivia
-1. This skill is highly aesthetic
-2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
-3. The Snow Fall detection is not included in Version 1.18.2
+This skill is highly aesthetic
 
 ---
 
@@ -96,7 +95,7 @@ ID: ["thorigins:fox/thsmol"]
 
 ## Core Effects
 1. Shrink to 70% of Normal Size
-2. Max Health reduces to 8 hearts
+2. Max Health reduces by 2 hearts (4 Health)
 3. Mob follow ranges reduces to 80% of normal ranges
 
 ---
@@ -106,9 +105,9 @@ ID: ["thorigins:fox/thsmol"]
 ID: ["thorigins:fox/thfood"]
 
 ## Core Effects
-1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 8 extra saturations
-2. Preys (Raw/cooked) (Chicken + Rabbit + Cod + Salmon + Tropical Fish) (a.k.a Small Creatures >:3) will now provide 2 extra foodpoints and 5 extra saturations
-3. When consumed the above foods, apply regeneration 1 for 3s. And they are edible even when you are at full hunger
+1. Glow berries and Sweet berries will now provide 3 extra foodpoints and 7 extra saturations
+2. Preys (Raw/cooked) (Chicken + Rabbit + Cod + Salmon + Tropical Fish) (a.k.a Small Creatures >:3) (Configurable in "regen_foods.json" tag) will now provide 2 extra foodpoints and 5 extra saturations
+3. When consumed the above foods, apply regeneration 1 for 3s
 4. Raw chicken and rotten flesh will not give you negative effects
 5. When consumed Sweet berries / Glow berries:
 >* 75%(Sweet berries) / 70%(Glow berries) chance nothing will happen
@@ -123,8 +122,8 @@ ID: ["thorigins:fox/thfood"]
 >>* Resistance 1
 >>* Saturation 1
 >>* Regeneration 2
-6. All other foods, except for rotten flesh, apple, golden apple, enchanted golden apple and golden carrot will only provide half as much foodpoint and saturation as before
-7. Temporal Starving: If your food level <= 5 (2.5 bar of hunger), you will enter a state of "starving"\
+6. All other foods (Excluding modded foods, and foods defined in "fox_foods.json" tag) will only provide half as much foodpoints and saturation as before
+7. Temporal Starving: If your food level reaches <= 5 (2.5 bar of hunger), you will enter a state of "starving"\
 In this state, the nerfed foods will have different effects:
 >1. Provide 75% of Original Food Points
 >2. Provide NO Original Food's Saturation
@@ -164,7 +163,7 @@ ID: ["thorigins:fox/thshy"]
 When meeting certain conditions, apply "Fear" effect **Every Tick**
 
 **Fear Effect**:
-1. Shaking for 8s (Aesthetic)
+1. Shaking for 5s (Aesthetic)
 2. Speed 1 for 5s
 3. Weakness 1 for 5s
 
@@ -178,8 +177,8 @@ When meeting certain conditions, apply "Fear" effect **Every Tick**
 * Spawn of Lightning
 * Current Health is less than 3 hearts
 * In the Nether / In the End
-* 18 blocks near an entity with tag "foxiefear" but without tag "foxietrust"
-* 18 blocks near a Human / Enderian / Blazeborn / Shulk Origin Player without tag "foxietrust"
+* 18 blocks near an entity with tag "foxiefear" but without tag "foxie_trust"
+* 18 blocks near a Human / Enderian / Blazeborn / Shulk Origin Player without tag "foxie_trust"
 
 [Right Click] a Tamed Wolf with empty hand to give it tag 'foxie_trust', this wolf will not be feared by player with this fox origin.
 If you are hit by a wolf with that tag, the tag is removed
@@ -200,21 +199,15 @@ Conquer most fears in various ways:
 
 ---
 
-## Aesthetic Effects
-### When Current Health is less than 3 hearts
-Spawn dust_color_transition particle (Red colored), Crouch to hide it.
-
----
-
 # Weak
 
 ID: ["thorigins:fox/thweak"]
 
 ## Core Effects
 1. Cannot use shield
-2. Equipping armors that are heavier than iron armors will give you weakness and slowness
+2. Equipping armors that are heavier than iron armors will give you weakness 1 and slowness 2
 3. Use up air twice as fast as normal when under water
-4. Mace will:
->1. Holding it will give you slowness
->2. Its damage is reduced by 82.5%
->3. You will have chance to receive 10 damages / receive 50 damages / drop your main and off hand / nothing happen if you do >= 50 damages with it
+4. [1.21+] Mace:
+>1. Holding it will give you slowness 5
+>2. Your damage with it is reduced by 82.5%
+>3. You will have chance to receive 10 damages / receive 50 damages / drop your main and offhand items / nothing happen if you do >= 50 damages with the mace
