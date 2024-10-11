@@ -26,7 +26,6 @@ maybe come back later after a few days? :3
 >1. [Fox Sound Pack](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#fox-sound-pack)
 >2. [ThTrackers](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#thtrackers)
 >3. [loadin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#loadin)
->4. [ticks](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#ticks)
 
 ## Useful Stuffs
 [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
