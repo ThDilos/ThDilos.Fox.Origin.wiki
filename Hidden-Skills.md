@@ -2,33 +2,33 @@
 
 ID: ["thorigins:fox/thsound"]
 
-## Functions
-### Sound Control System
-Manage whether the individual sound in all powers are played. Change with the [Fox(es) Settings]
-
 ## Aesthetic Effects
-## Interacted by another player:
+## You can be interacted by another player:
 ### 1. Boop
-Interactor right click you:
+Interactor [right click] you:
 1. Play fox.ambient sound
 2. Send messages to bother players
 3. Trigger the 3s interaction cooldown
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
 ### 2. Pet
-**Interactor is Sneaking** + Interactor right click you:
+**Interactor is Sneaking** + Interactor [right click] you:
 1. Play cat.purr sound
 2. Trigger the 3s interaction cooldown
 3. Halve the timer for triggering the [Sleepin] Mode
 4. If the interactor has tag "foxiefear", give them tag "foxietrust"
 
 ### 3. Feed
-**Interactor is Sneaking** + Interactor right click you **with Sweet Berries / Glow Berries**:
+**Interactor is Sneaking** + Interactor [right click] you **with Sweet Berries / Glow Berries**:
 1. Play fox.eat sound
 2. Trigger the 3s interaction cooldown
 3. Give the fox origin player foodpoints and saturation that equal to a berries to them
 4. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
 5. If the interactor has tag "foxiefear", give them tag "foxietrust"
+
+### 4. Open to more suggestions :3 hmu on discord
+1. Must not collide with the above trigger
+2. E.g. Interactor uses a [Brush] to [right click] you to xxx
 
 ## Fox Sonuds:
 ### Play Fox Sounds:
@@ -37,17 +37,17 @@ Interactor right click you:
 * Play fox.hurt when hurt
 * Play fox.eat when eat
 * Play fox.aggro when eat disliked food ([nerfed food](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#unique-taste))
-* Play fox.ambient when wakeing up
+* Play fox.ambient when waking up
 
 ### When hit by a stick:
 1. Play bonk sound
 2. If bonked too much, become a xylophone, reset after 1.5s or looping through the whole score. Remain Crouching to hide fox.hurt sound
-3. If your Foxtype is set to Fox pup, the sounds played will have a higher pitch
 
 ---
 
 ## Trivia
-I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
+1. I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
+2. If your Foxtype is set to Fox pup, all Fox sounds played throughout this origin will have a higher pitch
 
 ---
 
@@ -56,8 +56,9 @@ I have no idea whether these interactions even work, I got no one to test with l
 ID: ["thorigins:fox/thtrackers"]
 
 ## Functions:
-### Fear Recorder:
-Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
+1. Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
+2. Keeps track whether your size has been modified by **Passive Skill [Smol](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#smol)**
+3. Give you Tag "foxie" if you don't have
 
 ---
 
@@ -66,17 +67,7 @@ Provide trackers and counters for **Passive Skill [Timidity](https://github.com/
 ID: ["thorigins:fox/loadin"]
 
 ## Functions:
-Grant the Hidden Skill ThTrackers manually, with power_source = thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the Extended fox evolution mod, not affecting game play
-
----
-
-# Ticks
-
-ID: ["thorigins:fox/ticks"]
-
-## Functions:
-Containing ALL the ticking function of this origin, this is more performant.\
-If this power is removed, everything will break.
+Grant the Hidden Skills ThTrackers and Universal Settings upon entering the world, with power_source: thorigins_universal. To keep track of your records if you turn to other origins, and to provide support for the [[Expanded Fox Origins](https://github.com/ThDilos/ThDilos.Fox.Expanded)], not affecting game play
 
 ---
 
@@ -85,5 +76,5 @@ If this power is removed, everything will break.
 ID: ["thorigins:fox/universal_settings"]
 
 ## Functions:
-Containing some toggle-able things you can change about this Origin.\
+Containing some toggle-able things you can change about this Origin\
 And the OP-Level, which is used to increase or reduce the damage output. By default it's 4
