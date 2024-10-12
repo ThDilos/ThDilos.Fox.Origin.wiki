@@ -89,7 +89,7 @@ In a Nut Shell: Max Possible Damage Dealt = (1 + 0.6875 * OP Level) * Initial Da
 | 3 | 206.25 % | 85.4327 | 32.5458
 | 4 | 275.00 % | 104.6115 | 39.8520
 | 5 | 343.75 % | 123.7903 | 47.1582
->There is also the Extra strike that deal a fixed amount of 3 damage, bypass armor, can be considered if the target has proper armor.
+>There is also the Extra strike that deal 3 damage (Affected by Hunger Multiplier), bypass armor, can be considered if the target has proper armor.
 
 ### If you have other mods installed, that would add weapon damage in some way, it would too be magnified by the Damage multiplier
 You are suggested to tune down the OP Level by hand, or use a repeating command block if there will be multiple fox origin players.
