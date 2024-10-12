@@ -128,8 +128,8 @@ In a Nutshell: Max Possible Damage Dealt = ((2 + 0.75 + 1) * OP Level) **+** Ini
 | 4 | 15 | 43.6464 | 16.6272
 | 5 | 18.75 | 47.5839 | 18.1272
 
->But this doesn't mean it's always a nerf, rather, it still **BUFFs** your damage in some circumstances
->For example, if the player only used Pounce and crit hit a mob with fist at full hunger, no other effects
+>But this doesn't mean it's always a nerf, rather, it still **BUFFs** your damage in some circumstances\
+>For example, if the player only used Pounce and crit hit a mob with fist at full hunger, no other effects\
 >Multiply system yields 1.5 * 300% * 1.05% = 4.725 Final Damage, but the Addition System yields (1.5 + 8) * 1.05% = 9.975 Final Damage!
 
 ### Observation:
