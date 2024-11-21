@@ -16,7 +16,7 @@ ID: ["thorigins:fox/thdash"]\
 Apply 0.5 exhaustion. 
 Adds velocity to forward and upward motions.
 When falling down (fall_distance > 0.5):
-1. Your attack damage increases to 300% 
+1. Your attack damage increases to 200% 
 2. Your reach increases to 115%
 3. Damages you receive increases to 200%
 
@@ -44,7 +44,7 @@ If you are **in the hunting phase**, from **Active Skill [Hunt]**, your pouncing
 ### Magnetoreception:
 If you are **in the hunting phase**, and **facing Northeast** (y_rotation=-160.-135) (2 Magnet Icons) or **Southwest** (y_rotation=-340..-315) (1 Magnet Icon)\
 Your next **pounce** in this direction will have additional effects of:
-1. Your attack damage further increases by 25% (Northeast) or 15% (Southwest)
+1. Your attack damage further increases by 125% (Northeast) or 62.5% (Southwest)
 2. Your reach further increases by 20%
 
 Landing / initiate another pounce will end / refresh the Magnetoreception.
@@ -181,7 +181,8 @@ If you pounced at the last second, the Hunt phase will be extended until you lan
 The effects from **Passive Skill [Timidity]** is blocked through out Phase 1 & 2
 
 ### Master of Hiding:
-The wolves and polar bears will not be angered (from **Passive Skill Foxiality**) by your presence if you are invisible with this skill
+The wolves and polar bears will not be angered (from **Passive Skill Foxiality**) by your presence if you are invisible with this skill\
+Unless you get <= 2 blocks close to them
 
 ### Environment Adapting:
 Throughout Phase 1 & 2, the timer to adapt to the Nether and the End will run twice as fast. And:
