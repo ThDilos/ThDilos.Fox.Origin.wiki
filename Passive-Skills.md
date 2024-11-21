@@ -27,24 +27,65 @@ ID: ["thorigins:fox/thfoxiality"]
 2. Damage against natural preys (Entities listed under "prey.json" tag) increased to 400%
 3. Ignore Berry Bushes (Damage and Slowness)
 4. Hold Jump to climb up powder snow
-5. Anger Wolves in 18 block radius
-6. Anger Polar bears in 16 blocks radius
-7. Wolves and Polar bears do 2x damages to you
-8. Foxes in 16 block radius will trust you
-9. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
-10. Unable to fall asleep when:
+5. Receive a random item when waking up. (Items and their Chances is equal to the items foxes hold when spawn naturally)
+6. Unable to fall asleep when:
 >1. Not under shade (exposed to sky)
 >2. There are fear factors nearby (From Passive Skill Timidity)
 >3. When during Hunt Phase (From Active Skill Hunt)
-11. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
-12. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
-13. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
+7. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
+8. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
+9. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
+10. Foxes in 16 block radius will trust you
+11. Anger Wolves in 18 block radius
+12. Anger Polar bears in 16 blocks radius
+13. Whenever a wolf, a polar bear, or any entity with tag "foxie_predator" hit you, and dealt >= 2.5 damages, you will be:
+>1. After 4 ticks, receive an EXTRA STRIKE (Type: thorigins:predator_bite) [Bypass Invincible Frame, Armor, Enchantments, Resistance Potion Effects]
+>2. This EXTRA STRIKE deals 3 damages
+>3. Apply Weakness 3 and Nausea for 5s, Slowness 5 for 1.5s to you
+14. There is a way to nullify the EXTRA STRIKE, the factors are Number of Armor Pieces Equipped and Resistance Potion Amplitude
+>1. It's hard to explain cuz I myself can't fully understand it.
+>2. For a TL;DR, the more armor pieces you equipped (Out of the 4 slots), and the higher the amplitude of Resistance Potion effect you have on you, the more _likely_ you'll not trigger the EXTRA STRIKE
+>3. And if you have Resistance 4 (Vanilla-ly from Turtle Master Potion), the chance is 100%, the EXTRA STRIKE will never be triggered
+>4. Now, here is the technical explanation:
+>
+> Imagine you have an Integer variable "K" = 0, whenever the EXTRA STRIKE is about to be triggered, it is checked\
+> If its value is ABOVE OR EQUAL TO 20, EXTRA STRIKE fails and will NOT be triggered\
+> After every checking, its value is reset to 0
+>
+> For Armor Pieces, in every checking of K:\
+> If you have a Helmet on, there is a 31.4% to increase K by 8\
+> If you have a Chestplate on, there is a 31.4% to increase K by 15\
+> If you have a Leggings on, there is a 31.4% to increase K by 10\
+> If you have a Boots on, there is a 31.4% to increase K by 5
+>
+> The logic is, the more covered your body is, the less likely you'll get damaged from bites (In this case EXTRA STRIKE)
+>
+> Let's say you have a full set of armor on, regardless which material, as long as you can get K to above 20, you won't trigger EXTRA STRIKE\
+> idk what the expected probability is, too lazy to calculate\
+> But if you only have a helmet and boots, or a helmet and leggings, or other combinations with highest possible K < 20, the EXTRA STRIKE will always Trigger. Because you can't pass the condition checking of K >= 20
+> 
+> Then, for the Resistance Potion Effect:\
+> If you have Resistance 1, K will increase by 5\
+> If you have Resistance 2, K will increase by 7\
+> If you have Resistance 3, K will increase by 12\
+> If you have Resistance 4, K will increase by 20
+> 
+> So the Resistance Potion effect will make the condition checking easier to pass\
+> And at Resistance 4, since K always satisfies the condition checking, EXTRA STRIKE will NEVER TRIGGER on you
+> 
+> And Yeah that's pretty much about it
 
 ---
 
 ## Trivia
 1. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
 2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
+3. For the EXTRA STRIKE from Wolf and Polar Bear to you, your difficulty setting will increase its amount (Unintentional, Minecraft did it not me), like if you are in Hard Difficulty, you'll receive more of this TRUE damage from wolves / polar bears. (Not sure if the attacker is Player with tag)
+> Don't you think the 31.4% is a weirdly specific number?\
+> Because in the first model, the armor pieces and Resistance effect have the same weight of increase K by 10, with the same chance\
+> 31.4% is a very nice number, because [This is a very standard Binomial Problem]
+> If you have all 4 armors equipped and resistance potion effect, the chance of you passing the check is (1 - Binomcdf(5, 0.314, 1)) = 50.03848972%!
+> Very close to 50% and I like it a lot ;)
 
 ---
 
@@ -123,12 +164,6 @@ ID: ["thorigins:fox/thfood"]
 >>* Saturation 1
 >>* Regeneration 2
 6. All other foods (Excluding modded foods, and foods defined in "fox_foods.json" tag) will only provide half as much foodpoints and saturation as before
-7. Temporal Starving: If your food level reaches <= 5 (2.5 bar of hunger), you will enter a state of "starving"\
-In this state, the nerfed foods will have different effects:
->1. Provide 75% of Original Food Points
->2. Provide NO Original Food's Saturation
->3. Give you Hunger 1 for 5 seconds
->4. Will not trigger the fox.aggro sound
 
 ---
 
@@ -160,7 +195,7 @@ The 3rd effect is considered the biggest nerf of this origin (by me). You'll hav
 ID: ["thorigins:fox/thshy"]
 
 ## Core Effects
-When meeting certain conditions, apply "Fear" effect **Every Tick**
+When meeting certain conditions, apply "Fear" effect
 
 **Fear Effect**:
 1. Shaking for 5s (Aesthetic)
@@ -209,8 +244,8 @@ ID: ["thorigins:fox/thweak"]
 3. Use up air twice as fast as normal when under water
 4. [1.21+] Mace:
 >1. Holding it will give you slowness 5
->2. Your damage with it is reduced by 82.5%
->3. You will have chance to receive 10 damages / receive 50 damages / drop your main and offhand items / nothing happen if you do >= 50 damages with the mace
+>2. Your damage with it is reduced by 50%
+>3. You will have chance to trigger some special surprises >:3 all luck-based
 
 ---
 
