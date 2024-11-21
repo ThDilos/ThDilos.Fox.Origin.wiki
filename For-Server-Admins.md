@@ -28,7 +28,28 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 8. 1.21 ✩✩✩✩?
 >There is a huge change in the Origins Mod, no backwards-compatibility\
 >I did an integration for 1.21 already, but not fully tested\
->Might break in later version cuz Origins is still in Alpha when I did the integration
+>Might break in later version cuz Origins is still in Alpha when I did the integration\
+>Also my CPU is constantly throttling when running with it, and even with Human Origin, I can get to 85+ DC. I think you might need some hardware power for 1.21+
+
+## About the environments
+Due to its complexity, and despite my continuous efforts to make it less performance-costing, this origin will still inevitably bring lag to a server, thus...\
+If you don't feel lag at all, GOOD, that means my efforts have paid off ;). Or you got a really beefy server\
+Else, if other players become completely unplayable because of the lag, whenever they get close to a Fox Origin player,\
+consider removing this Origin.
+
+This Origin is best to be played:
+1. in Single Player
+2. in Semi-Vanilla Server with not many mods
+3. when Only 1 or 2 players are going to pick this Origin
+
+## If you get incredibly laggy client-wise, not server-wise, in terms of Frame Dropping
+If you are using 1.21+, this might be normal, cuz my Ryzen 9 CPU is also throttling hard, there is nothing we can do.\
+Except waiting for optimization on Origins / Fabric end 
+
+If you are using other versions, this is highly likely to be a mod conflict.\
+Since this Origin uses many types of power, it is more prone to underlying conflicting issue.\
+For these lags, you can proceed with the step 3 listed below.
+
 ## If you encountered any unexpected situations:
 >1. Quit and re-enter the world
 >2. If above fail, do a reset function that wipe any thing related to this origin from you 
@@ -56,16 +77,16 @@ In a Nut Shell: Max Possible Damage Dealt = (1 + 0.6875 * OP Level) * Initial Da
 
 ### Detailed Calculation Step
 >These are the key Damage Modifiers of this Origin 
->1. Active Skill [Pounce]: After pounce, when falling down, the damage dealt is increased by [50% * OP Level], damage received is increased by [25% * OP Level]
+>1. Active Skill [Pounce]: After pounce, when falling down, the damage dealt is increased by [25% * OP Level], damage received is increased by [25% * OP Level]
 >2. Active Skill [Hunt]: Time that this skill is activated. Mid-day: increased by [6.25% * OP Level] / Mid-Night: increased by [12.5% * OP Level]
->3. Active Skill [Hunt] + Active Skill [Pounce]: Angle of the [Pounce] during [Hunt]. North-east: increased by [6.25% * OP Level] / South-west: increased by [3.75% * OP Level]
+>3. Active Skill [Hunt] + Active Skill [Pounce]: Angle of the [Pounce] during [Hunt]. North-east: increased by [31.25% * OP Level] / South-west: increased by [15.625% * OP Level]
 >4. Passive Skill [Fast-Paced]: Hunger Level of the player (From 105% to 40%)
 
 >The 3 Active Skill Damage Modifier is "multiply_base", and the Passive Skill is "multiply_total".
 
 ### This is how to calculate the final damage dealt
->For example, assume a fox origin player with _**OP Level 4 (Default)**_, _**Full Hunger (105%)**_, Pounced (50% * 4 = 200%) during Hunt in Mid-Night (12.5% * 4 = 50%) facing the North-east Direction (6.25% * 4 = 25%)\
->The Total Damage modifier with Type "multiply_base" would be 200% + 50% + 25% = 275%\
+>For example, assume a fox origin player with _**OP Level 4 (Default)**_, _**Full Hunger (105%)**_, Pounced (25% * 4 = 100%) during Hunt in Mid-Night (12.5% * 4 = 50%) facing the North-east Direction (31.25% * 4 = 125%)\
+>The Total Damage modifier with Type "multiply_base" would be 100% + 50% + 125% = 275%\
 >The final damage would be:\
 >Final Damage Dealt = [(275% * Initial Damage Dealt) + Initial Damage Dealt] * 105%\
 >Or in short, 375% * Initial Damage Dealt * 105%
@@ -97,20 +118,20 @@ You are suggested to tune down the OP Level by hand, or use a repeating command 
 This fox origin actually has a steep learning curve, the above damage can only be achieved if the player has played this origin for long enough. Do consider this while adjusting OP Level
 
 ## Addition Damage System (Newer, tamer)
-In a Nutshell: Max Possible Damage Dealt = ((2 + 0.75 + 1) * OP Level) **+** Initial Damage Dealt) * Hunger Factor
+In a Nutshell: Max Possible Damage Dealt = (3.75 * OP Level) **+** Initial Damage Dealt) * Hunger Factor
 
 ### Detailed Calculation Step
 >These are the key Damage Modifiers of this Origin 
->1. Active Skill [Pounce]: Same triggering as above, but directly add [2 * OP Level] damage to your damage dealt, damage received is increased by [25% * OP Level] (No Change)
+>1. Active Skill [Pounce]: Same triggering as above, but directly add [1 * OP Level] damage to your damage dealt, damage received is increased by [25% * OP Level] (No Change)
 >2. Active Skill [Hunt]: Same triggering as above, Mid-day: directly add [0.5 * OP Level] / Mid-Night: directly add [1 * OP Level]
->3. Active Skill [Hunt] + Active Skill [Pounce]: Same triggering as above, North-east: directly add [0.75 * OP Level] / South-west: directly add [0.25 * OP Level]
+>3. Active Skill [Hunt] + Active Skill [Pounce]: Same triggering as above, North-east: directly add [1.75 * OP Level] / South-west: directly add [0.875 * OP Level]
 >4. Passive Skill [Fast-Paced]: Hunger Level of the player (From 105% to 40%) (No Change)
 
 >The 3 Active Skill Damage Modifier is "**addition**", and the Passive Skill is "multiply_total".
 
 ### This is how to calculate the final damage dealt
->For the same example, a fox origin player with _**OP Level 4 (Default)**_, _**Full Hunger (105%)**_, Pounced (2 * 4 = 8) during Hunt in Mid-Night (1 * 4 = 4) facing the North-east Direction (0.75 * 4 = 3)\
->The Total Damage modifier with Type "addition" would be 8 + 4 + 3 = 15\
+>For the same example, a fox origin player with _**OP Level 4 (Default)**_, _**Full Hunger (105%)**_, Pounced (1 * 4 = 4) during Hunt in Mid-Night (1 * 4 = 4) facing the North-east Direction (1.75 * 4 = 7)\
+>The Total Damage modifier with Type "addition" would be 4 + 4 + 7 = 15\
 >The final damage would be:\
 >Final Damage Dealt = [(15 + Initial Damage Dealt] * 105%
 
@@ -130,7 +151,7 @@ In a Nutshell: Max Possible Damage Dealt = ((2 + 0.75 + 1) * OP Level) **+** Ini
 
 >But this doesn't mean it's always a nerf, rather, it still **BUFFs** your damage in some circumstances\
 >For example, if the player only used Pounce and crit hit a mob with fist at full hunger, no other effects\
->Multiply system yields 1.5 * 300% * 1.05% = 4.725 Final Damage, but the Addition System yields (1.5 + 8) * 1.05% = 9.975 Final Damage!
+>Multiply system yields 1.5 * 200% * 1.05% = 3.15 Final Damage, but the Addition System yields (1.5 + 4) * 1.05% = 5.775 Final Damage!
 
 ### Observation:
 The Multiply System simply scale the base damage, **your output is directly proportional to your input**\
@@ -141,7 +162,7 @@ But in more daily occasions, where the player just casually pounced and fist hit
 If you have factors that **Directly add to a player's base damage, even by a little**, from other mods\
 You should consider using the Addition System
 
-### If you are looking for even more precised OP Level Control
+## If you are looking for even more precised OP Level Control
 >The Resource of OP Level is fox/universal_settings_opness (Default 400, min 0, max 100000)\
 >Translate into OP Level is (opness / 100)\
 >You can use /resource set command to change the opness in precise manner\
