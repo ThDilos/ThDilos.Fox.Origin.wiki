@@ -3,30 +3,35 @@
 ID: ["thorigins:fox/thsound"]
 
 ## Aesthetic Effects
-## You can be interacted by another player:
-### 1. Boop
+## You can be interacted (**Right Clicked**) by another player:
+(The following sequence is in a big If-Else List. From Top-Down condition checking in sequence)
+### For all interactions
+1. Trigger the 3s interaction cooldown
+2. If the interactor has tag "foxiefear", give them tag "foxietrust"
+
+### 1. Feed
+Interactor [right click] you **with Sweet Berries / Glow Berries**:
+1. Play fox.eat sound
+2. Give you foodpoints and saturation that equal to a berries to them
+3. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
+
+### 2. Hug
+Interactor [right click] you while **their eye distance to your hitbbox is <= 0.8 block**
+1. Play wolf.whine sound
+2. Send messages to both players
+
+### 3. Pet
+Interactor [right click] you while **both of you are not looking at each other's head at the same time**:
+1. Play cat.purr sound
+2. Send messages to both players
+3. Halve the timer for triggering the [Sleepin] Mode
+
+### 4. Boop
 Interactor [right click] you:
 1. Play fox.ambient sound
-2. Send messages to bother players
-3. Trigger the 3s interaction cooldown
-4. If the interactor has tag "foxiefear", give them tag "foxietrust"
+2. Send messages to both players
 
-### 2. Pet
-**Interactor is Sneaking** + Interactor [right click] you:
-1. Play cat.purr sound
-2. Trigger the 3s interaction cooldown
-3. Halve the timer for triggering the [Sleepin] Mode
-4. If the interactor has tag "foxiefear", give them tag "foxietrust"
-
-### 3. Feed
-**Interactor is Sneaking** + Interactor [right click] you **with Sweet Berries / Glow Berries**:
-1. Play fox.eat sound
-2. Trigger the 3s interaction cooldown
-3. Give the fox origin player foodpoints and saturation that equal to a berries to them
-4. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
-5. If the interactor has tag "foxiefear", give them tag "foxietrust"
-
-### 4. Open to more suggestions :3 hmu on discord
+### 5. Open to more suggestions :3 hmu on discord
 1. Must not collide with the above trigger
 2. E.g. Interactor uses a [Brush] to [right click] you to xxx that carrying out xxx actions
 
