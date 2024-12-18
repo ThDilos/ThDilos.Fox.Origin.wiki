@@ -41,7 +41,9 @@ ID: ["thorigins:fox/thfoxiality"]
 13. Whenever a wolf, a polar bear, or any entity with tag "foxie_predator" hit you, and dealt >= 2.5 damages, you will be:
 >1. After 4 ticks, receive an EXTRA STRIKE (Type: thorigins:predator_bite) [Bypass Invincible Frame, Armor, Enchantments, Resistance Potion Effects]
 >2. This EXTRA STRIKE deals 3 damages
->3. Apply Weakness 3 and Nausea for 5s, Slowness 5 for 1.5s to you
+>3. Apply Weakness 3 and Nausea for 5s, Slowness 5 for 3s to you
+>4. Makes you unable to use [Pounce](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Active-Skills#pounce) for 3s, nullifies the running speedboost / jumpboost effects from [Agility](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#agility)
+>5. You are unable to Regenerate Naturally (When full hunger) for 3s
 14. There is a way to nullify the EXTRA STRIKE, the factors are Number of Armor Pieces Equipped and Resistance Potion Amplitude
 >1. It's hard to explain cuz I myself can't fully understand it.
 >2. For a TL;DR, the more armor pieces you equipped (Out of the 4 slots), and the higher the amplitude of Resistance Potion effect you have on you, the more _likely_ you'll not trigger the EXTRA STRIKE
@@ -78,7 +80,7 @@ ID: ["thorigins:fox/thfoxiality"]
 ---
 
 ## Trivia
-1. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
+1. Wolves and polar bears will not be angry at you if you are in creative mode.
 2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
 3. For the EXTRA STRIKE from Wolf and Polar Bear to you, your difficulty setting will increase its amount (Unintentional, Minecraft did it not me), like if you are in Hard Difficulty, you'll receive more of this TRUE damage from wolves / polar bears. (Not sure if the attacker is Player with tag)
 > Don't you think the 31.4% is a weirdly specific number?\
