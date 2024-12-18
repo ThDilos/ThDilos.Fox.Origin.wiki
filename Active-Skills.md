@@ -131,6 +131,7 @@ Slime, armor stand, bee can also be riden. Ridable Entity can be changed in \dat
 3. The invisibility from [Sleepin Mode] makes you almost completely safe, as most hostile mobs won't target you, however,
 4. Wolves and Polar bears can still anger at the Disguise Fox summoned, and
 5. If the disguise fox is damaged by wolf or polar bear, you will be reflected 6 damages (3 heart)
+6. There is **No Limit** to how many foxes you can put on your head, when you dismount them, order is LIFO (Stack Structure)
 
 ---
 
