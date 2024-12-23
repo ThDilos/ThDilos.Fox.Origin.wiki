@@ -24,8 +24,8 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >3. [loadin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#loadin)
 
 ## Useful Stuffs
-[For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
-[The Art of War](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/The-Art-of-War)
+1. [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
+2. [The Art of War](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/The-Art-of-War)
 
 ## Useful Commands
 ### Fox Setting Book
