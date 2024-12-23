@@ -25,15 +25,12 @@ This Wiki explains all the powers and skills this origin has, in detail.
 
 ## Useful Stuffs
 [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
+[The Art of War](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/The-Art-of-War)
 
 ## Useful Commands
 ### Fox Setting Book
 ```
 /function thorigins:fox_setting
-```
-### Factory Reset
-```
-/function thorigins:reset_all
 ```
 
 ## Trigger Available
