@@ -5,16 +5,14 @@ ID: ["thorigins:fox/thswift"]
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 140%
 2. If you sprint with empty hand, you get an additional 10% speed boost (Run on all 4)
-3. Ignore fall damage if your fall distance < 24
-4. By crouching when falling, reduce the fall damage you took by 80%
+3. Ignore fall damage if your fall distance < 24 (Fall Damage calculated from -20 base)
+4. By crouching when falling, reduce the fall damage you took by 50%
 
 ---
 
 ## Trivia
 1. Jump boost I & II will raise the threshold of fall damage ignoring, at 48 blocks at Jumpboost I and 72 blocks at Jumpboost II
 2. If jump boost is set to infinity duration, the above feature is gone. Because Origin can only detect duration up to 2147483647
-3. If you chain your first and second pounce directly towards the sky, you can jump higher than 24 blocks, which would be lethal if you don't crouch
-4. I muffled the annoying fall sound in a very broken way, you might still hear it occasionally...
 
 ---
 
