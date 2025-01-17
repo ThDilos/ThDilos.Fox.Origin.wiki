@@ -41,7 +41,7 @@ This Origin is best to be played:
 3. when Only 1 or 2 players are going to pick this Origin
 
 ## If you get incredibly laggy client-wise, not server-wise, in terms of Frame Dropping
-If you are using 1.21+, this might be normal, cuz my Ryzen 9 CPU is also throttling hard, there is nothing we can do.\
+If you are using 1.21+, this might be normal, cuz my Ryzen 9 CPU is also throttling hard, consider installing Client Optimization mods (Sodium Lithium etc.).\
 Except waiting for optimization on Origins / Fabric end 
 
 If you are using other versions, this is highly likely to be a mod conflict.\
