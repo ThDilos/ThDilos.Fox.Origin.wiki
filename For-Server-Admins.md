@@ -186,9 +186,9 @@ You should consider using the Addition System
 /kill @e[tag=hatting,type=fox,limit=1,sort=nearest,nbt={NoAI:1b}]
 ```
 **Remove all powers and reset Your Origins:** 
-```
-/function thorigins:reset_all
-```
+
+~~/function thorigins:reset_all~~ [REDACTED] (Moved into the Fox Setting Book)
+
 
 ---
 
