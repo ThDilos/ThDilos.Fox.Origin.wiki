@@ -27,9 +27,7 @@ Ideally would be as functional as the above 2, it's just that I have never done 
 >I havn't done much testing on these versions, but hopefully they are functional as intended
 8. 1.21 ✩✩✩✩?
 >There is a huge change in the Origins Mod, no backwards-compatibility\
->I did an integration for 1.21 already, but not fully tested\
->Might break in later version cuz Origins is still in Alpha when I did the integration\
->Also my CPU is constantly throttling when running with it, and even with Human Origin, I can get to 85+ DC. I think you might need some hardware power for 1.21+
+>Origins is still in Alpha, but it's getting better and more stable with each update
 
 ## About the environments
 Due to its complexity, and despite my continuous efforts to make it less performance-costing, this origin will still inevitably bring lag to a server, thus...\
