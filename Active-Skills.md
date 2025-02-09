@@ -159,7 +159,7 @@ For the next 5 seconds:
 2. Every third **melee** attack(with damage > 1) will trigger an **_extra strike_** after 4 ticks
 
 Effects of the extra strike:
-1. Apply 3 damage (type: thorigins:foxie_bite, pass through armor, ignore invincible frame.)
+1. Apply 2 damage (type: thorigins:foxie_bite, pass through armor, ignore enchantments / resistance, ignore invincible frame.)
 2. Feed you 2 food points + 2 saturation point
 3. Apply Weakness I and Nausea I effect for 3 & 5 seconds to the target mob
 4. Extend the Hunt Phase by 1.5s
@@ -233,4 +233,3 @@ ID: ["thorigins:fox/thstorage"]\
 
 ## Core Effects
 Open up a 5-slots mobile inventory that will keep the items when you die.
- 
