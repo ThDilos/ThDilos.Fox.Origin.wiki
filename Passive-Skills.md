@@ -5,7 +5,7 @@ ID: ["thorigins:fox/thswift"]
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 140%
 2. If you sprint with empty hand, you get an additional 10% speed boost (Run on all 4)
-3. Ignore fall damage if your fall distance < 24 (Fall Damage calculated from -20 base)
+3. Ignore fall damage if your fall distance < 24 (Fall Damage directly -20)
 4. By crouching when falling, reduce the fall damage you took by 50%
 
 ---
@@ -135,9 +135,13 @@ This skill is highly aesthetic
 ID: ["thorigins:fox/thsmol"]
 
 ## Core Effects
-1. Shrink to 70% of Normal Size
+1. Shrink to 70% of Normal Size (or shorter since V4.1.2)
 2. Max Health reduces by 2 hearts (4 Health)
 3. Mob follow ranges reduces to 80% of normal ranges
+
+
+## Trivia
+Implementation wise, the shrunk size has nothing to do with this Passive Skill, instead it's achieved via Hidden Skill [ThTrackers] and another layer [Foxsize]. In order to provide choosable sizes and consistent size across evolutions
 
 ---
 
@@ -157,7 +161,7 @@ ID: ["thorigins:fox/thfood"]
 >>* Strength 1
 >>* Absorption 1
 >>* Haste 1
->>* Instant Health
+>>* Heal 2 Hearts
 >>* Speed 1
 >>* Luck 1
 >>* Resistance 1
@@ -250,5 +254,5 @@ ID: ["thorigins:fox/thweak"]
 ---
 
 ## Trivia
-1. All the effects of this power can be toggled On/Off in the Universal Setting file
-2. You can One Shot a full health warden without the mace nerf (With optimal damage output conditions, discussed more in [For Server Admin](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/For-Server-Admins))
+1. **All** the effects of this power can be toggled On/Off in the Universal Setting file and Fox Setting Book
+2. Without the mace nerf, you can One Shot a full health warden (With optimal damage output conditions, discussed more in [For Server Admin](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/For-Server-Admins))
