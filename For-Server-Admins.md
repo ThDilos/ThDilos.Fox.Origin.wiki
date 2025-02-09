@@ -42,7 +42,6 @@ This Origin is best to be played:
 
 ## If you get incredibly laggy client-wise, not server-wise, in terms of Frame Dropping
 If you are using 1.21+, this might be normal, cuz my Ryzen 9 CPU is also throttling hard, consider installing Client Optimization mods (Sodium Lithium etc.).\
-Except waiting for optimization on Origins / Fabric end 
 
 If you are using other versions, this is highly likely to be a mod conflict.\
 Since this Origin uses many types of power, it is more prone to underlying conflicting issue.\
@@ -50,10 +49,7 @@ For these lags, you can proceed with the step 3 listed below.
 
 ## If you encountered any unexpected situations:
 >1. Quit and re-enter the world
->2. If above fail, do a reset function that wipe any thing related to this origin from you 
->```
->/function thorigins:reset_all 
->```
+>2. If above fail, do the reset function inside the Fox Setting Book that wipe any thing related to this origin from you 
 >3. If still fail, run this origin seperately with only Origins and Pehkui, and reintroduce other mods / origins to locate the incompatibility
 >4. Else, pm me on Discord or open an issue ticket, I'll get it checked asap
 
