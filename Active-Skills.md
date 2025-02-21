@@ -39,7 +39,8 @@ If you kill a mob with the effect of your **second pounce**, (i.e. your second p
 The Second pounce CD is refreshed instantly. Allowing you to quickly pounce among enemies.
 
 ### Hunting Pounce:
-If you are **in the hunting phase**, from **Active Skill [Hunt]**, your pouncing attack will be **guaranteed** to trigger the **_extra strike_**.
+1. If you are **in the hunting phase**, from **Active Skill [Hunt]**, your pouncing attack will be **guaranteed** to trigger the **_extra strike_**.
+2. You can prolong the Hunt by pouncing at the last second, because your Hunt Won't end until you land.
 
 ### Magnetoreception:
 If you are **in the hunting phase**, and **facing Northeast** (y_rotation=-160.-135) (2 Magnet Icons) or **Southwest** (y_rotation=-340..-315) (1 Magnet Icon)\
