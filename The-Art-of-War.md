@@ -94,6 +94,7 @@ _let your plans be dark and impenetrable as night_\
 **Here are some traps that work EXTREMELY effective against them:**
 1. The Wolf Pit (Fall in = Pounce Disabled, Regen Disabled, Sprint Disabled = death) [Need to be at least 17 blocks away, so they won't get alerted by the wolves and Passive Fear effect]
 2. Stalagmite Field (Any pounce is almost lethal)
+![Minecraft_ 1 20 1 - Singleplayer 2025-02-21 21-37-48 00_03_49-00_03_55](https://github.com/user-attachments/assets/5cd046a1-6c1c-4cfe-915b-f902f692e023)
 3. Instant Explosive Mine (No reaction time given to pounce away) [Any other traps that leave no time for reaction]
 4. Classic Lava Pit (175% Fire Damage) [Early Game only] [Won't work for Late Game (Fire Resistance / Fire Protection)]
 
