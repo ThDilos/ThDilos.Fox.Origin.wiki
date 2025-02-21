@@ -89,6 +89,18 @@ If you are not hydrophobic, fighting in rain is a good idea, where their movemen
 2. Crystals or any explosives
 3. Lava Bucket or even Flint & Steel
 
+### TRAPs
+_let your plans be dark and impenetrable as night_\
+**Here are some traps that work EXTREMELY effective against them:**
+1. The Wolf Pit (Fall in = Pounce Disabled, Regen Disabled, Sprint Disabled = death) [Need to be at least 17 blocks away, so they won't get alerted by the wolves and Passive Fear effect]
+2. Stalagmite Field (Any pounce is almost lethal)
+3. Instant Explosive Mine (No reaction time given to pounce away) [Any other traps that leave no time for reaction]
+4. Classic Lava Pit (175% Fire Damage) [Early Game only] [Won't work for Late Game (Fire Resistance / Fire Protection)]
+
+**Ineffective Traps:**
+1. Fall Damage Focused Trap (They are highly resistant to Fall damage)
+2. Ambush (They are very mobile) [Unless there is absolutely no way to escape]
+
 ---
 
 Lmk if this guide helps you take down a fox :3
