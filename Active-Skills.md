@@ -37,6 +37,8 @@ And it will trigger the Cooldown again.
 ### Killing Streak:
 If you kill a mob with the effect of your **second pounce**, (i.e. your second pounce's CD is not ready)\
 The Second pounce CD is refreshed instantly. Allowing you to quickly pounce among enemies.
+![Killing Streak](https://github.com/user-attachments/assets/5bb8c633-08b2-497b-aa74-184e42cba7d3)
+
 
 ### Hunting Pounce:
 1. If you are **in the hunting phase**, from **Active Skill [Hunt]**, your pouncing attack will be **guaranteed** to trigger the **_extra strike_**.
