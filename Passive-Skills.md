@@ -8,6 +8,8 @@ ID: ["thorigins:fox/thswift"]
 3. Ignore fall damage if your fall distance < 24 (Fall Damage directly -20)
 4. By crouching when falling, reduce the fall damage you took by 50%
 
+If the Armor Restriction from Passive Skill [[Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak)] is triggered, sprinting jump boost / speed boost is nullified
+
 ---
 
 ## Trivia
@@ -21,7 +23,7 @@ ID: ["thorigins:fox/thswift"]
 ID: ["thorigins:fox/thfoxiality"]
 
 ## Core Effects
-1. Permanent Night Vision with strength 0.5
+1. Permanent Night Vision with strength 0.5, when OffHand not holding a light-emitting block with light level > 13
 2. Damage against natural preys (Entities listed under "prey.json" tag) increased to 400%
 3. Ignore Berry Bushes (Damage and Slowness)
 4. Hold Jump to climb up powder snow
@@ -79,8 +81,9 @@ ID: ["thorigins:fox/thfoxiality"]
 
 ## Trivia
 1. Wolves and polar bears will not be angry at you if you are in creative mode.
-2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
-3. For the EXTRA STRIKE from Wolf and Polar Bear to you, your difficulty setting will increase its amount (Unintentional, Minecraft did it not me), like if you are in Hard Difficulty, you'll receive more of this TRUE damage from wolves / polar bears. (Not sure if the attacker is Player with tag)
+2. When Switching a light-emitting block to your offhand, you'll see a blindness effect used to simulate the Light adaptation.
+3. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
+4. For the EXTRA STRIKE from Wolf and Polar Bear to you, your difficulty setting will increase its amount (Unintentional, Minecraft did it not me), like if you are in Hard Difficulty, you'll receive more of this TRUE damage from wolves / polar bears. (Not sure if the attacker is Player with tag)
 > Don't you think the 31.4% is a weirdly specific number?\
 > Because in the first model, the armor pieces and Resistance effect have the same weight of increase K by 10, with the same chance\
 > 31.4% is a very nice number, because [This is a very standard Binomial Problem]
@@ -244,7 +247,7 @@ ID: ["thorigins:fox/thweak"]
 
 ## Core Effects
 1. Cannot use shield
-2. Equipping armors that are heavier than iron armors will give you weakness 1 and slowness 2
+2. Equipping armors that make you having more than 15 armor points (full iron-set) will give you weakness 1 and slowness 2
 3. Use up air twice as fast as normal when under water
 4. [1.21+] Mace:
 >1. Holding it will give you slowness 5
