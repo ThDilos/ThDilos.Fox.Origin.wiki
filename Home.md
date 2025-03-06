@@ -23,6 +23,11 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >2. [ThTrackers](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#thtrackers)
 >3. [loadin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#loadin)
 
+* Optional Skills
+>1. [Walk on Powder Snow](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Optional-Skills#walk-on-powder-snow)
+>2. [Fall Sound Muter](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Optional-Skills#fall-sound-muter)
+>3. [Lead](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Optional-Skills#lead)
+
 ## Useful Stuffs
 1. [For Server Admin](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/For-Server-Admins)
 2. [The Art of War](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/The-Art-of-War)
