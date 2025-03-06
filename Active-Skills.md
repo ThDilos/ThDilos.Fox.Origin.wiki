@@ -52,6 +52,8 @@ Your next **pounce** in this direction will have additional effects of:
 
 Landing / initiate another pounce will end / refresh the Magnetoreception.
 
+If the Armor Restriction from Passive Skill [[Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak)] is triggered, Pounce Strength is greatly reduced.
+
 ---
 
 ## Aesthetic Effects
