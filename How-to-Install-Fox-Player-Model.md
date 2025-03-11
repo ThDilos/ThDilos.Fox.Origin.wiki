@@ -48,6 +48,31 @@ Download these 2 files before the tutorial!
 
 ![9](https://github.com/user-attachments/assets/44c82332-8579-425e-8ee7-63db1870f5c3)
 
+---
+
+Now, the above steps apply to most of the [Figura Avatars].\
+You can stop here, but follow the next few steps to make the model more compatible with this [Fox Origin] by
+>1. Setting to Intended Hitbox Height / Eye Height
+>>1. Your View is Sinked to slightly above ground
+>>2. Your Hitbox Height is Shrunk to be even Shorter than the "XS FoxSize"
+>2. Automatically Setting to the Correct [FoxType]
+>>1. You are set to FoxType 5, for Figura Avatars.
+>>>1. No more Invisibility
+>>>2. No more Sleeping Fox Summoned
+>>>3. No more messing with your Size to accommodate the Fox Summoned
+>>2. You can set to FoxType 6, in this type most of the Fox Sounds you emitted will be higher pitched (Fox Pup)
+>>3. You can still trigger FoxType to 0-3, and trigger it back to 5 or 6
+
+1. Open the [Fox Setting Book] you get once you choose this Origin.\
+If you've lost it, use the command `/function thorigins:fox_setting` as an admin to get the Book back
+![2025-03-11_21 33 20](https://github.com/user-attachments/assets/09a93512-e1e3-4450-a47e-5ed4f062c783)
+
+2. Flip to ~ Page 10, look for the "**[ON / _OFF_] Figura Mode**" Button.\
+Click [**ON**]
+![2025-03-11_21 33 53](https://github.com/user-attachments/assets/890f1e0a-1b26-44ed-98b6-1da74977ff19)
+
+---
+
 Now you are all set! You also have an emote wheel on this avatar, you can check the keybind for the Figura emote wheel!
 
 ## Fun Thing you can try
