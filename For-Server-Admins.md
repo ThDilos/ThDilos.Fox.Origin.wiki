@@ -9,7 +9,7 @@ If I am to rank the "functionality" of this origin in different versions:
 >Functionality depends on the official Origins Mod, ideally would be fully-functional after a few updates\
 If it's not, we can only wait for the Origins Mod's updates
 3. Fabric 1.20.4 ✩✩
->This version's Origins is still in Alpha(.4). And Origins Focus currently is in 1.21+.
+>This version's Origins is still in Alpha(.4). And Origins' Update Focus is in 1.21+ currently.\
 >Currently Knowing that Fox Setting Book is Completely unusable, maybe other powers as well...
 4. Fabric 1.19.4 ✩✩✩✩
 >Lower Version while maintain all the powers' functionalities\
