@@ -33,6 +33,7 @@ This skill can only be used when food level > 0. i.e. Have at least 0.5 bar of h
 The effects are exactly the same as the first pounce.\
 However, the exhaustion applied is much higher, with the value of 5 (10x the first one's).\
 And it will trigger the Cooldown again.
+![Double Pounce](https://thdilos.top:20009/imageuwu/DoublePounce.gif)
 
 ### Killing Streak:
 If you kill a mob with the effect of your **second pounce**, (i.e. your second pounce's CD is not ready)\
