@@ -49,6 +49,7 @@ Download these 2 files before the tutorial!
 ![9](https://github.com/user-attachments/assets/44c82332-8579-425e-8ee7-63db1870f5c3)
 
 ---
+## You can stop here if you do not have admin permission
 
 Now, the above steps apply to most of the [Figura Avatars].\
 You can stop here, but follow the next few steps to make the model more compatible with this [Fox Origin] by
