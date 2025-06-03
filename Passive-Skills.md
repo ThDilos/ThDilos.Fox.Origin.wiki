@@ -35,9 +35,10 @@ ID: ["thorigins:fox/thfoxiality"]
 7. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
 8. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
 9. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
+10. Every second tp pickupable items in a 2 blocks range to you
 10. Foxes in 16 block radius will trust you
-11. Anger Wolves in 18 block radius
-12. Anger Polar bears in 16 blocks radius
+11. Anger Wolves and Polar bears in 18 block radius
+12. Wolves and Polar bears (All entities defined in `thorigins:predator`) receives speed 2 and dolphin's grace 1 when chasing after you
 13. Whenever a wolf, a polar bear, or any entity with tag "foxie_predator" hit you, and dealt >= 2.5 damages, you will be:
 >1. After 4 ticks, receive an EXTRA STRIKE (Type: thorigins:predator_bite) [Bypass Invincible Frame, Armor, Enchantments, Resistance Potion Effects]
 >2. This EXTRA STRIKE deals 3 damages
@@ -210,8 +211,7 @@ When meeting certain conditions, apply "Fear" effect
 3. Weakness 1 for 5s
 
 **Fear conditions**
-* 16 blocks near a Polar bear
-* 18 blocks near a Wolf
+* 18 blocks near a `thorigins:predator` (includes Wolf and Polar bear by default)
 * 16 blocks near a Villager
 * 30 blocks near a Warden
 * 50 blocks near a Wither
@@ -224,6 +224,8 @@ When meeting certain conditions, apply "Fear" effect
 
 [Right Click] a Tamed Wolf with empty hand to give it tag 'foxie_trust', this wolf will not be feared by player with this fox origin.
 If you are hit by a wolf with that tag, the tag is removed
+
+[Sneak] to highlight the entity scaring you in a 15 blocks range
 
 ---
 
