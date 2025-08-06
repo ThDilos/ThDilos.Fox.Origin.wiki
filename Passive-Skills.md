@@ -102,12 +102,15 @@ ID: ["thorigins:fox/thfluffy"]
 2. Invulnerable to freezing damage (Unless your upper body is in rain)
 3. When in rain for 5s / in water for 0.2s trigger soaked effect
 4. When in the snowfall for 5s / in powder snow for 0.5s trigger snowed effect
+5. If you haven't been in soaked / snowed effect for 5 irl minutes, the next `origins:fire` damage you take will set you on fire for 10 seconds
 
 **Soaked Effect**:
 Reduce Movement speed by 20% (Avoid by wearing armors with total water_protection level > 4)
 
 **Snowed Effect**:
 None, purely aesthetic
+
+`origins:fire` includes damages from fire, stepping on magma blocks and more? (Not sure)
 
 ---
 
