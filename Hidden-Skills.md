@@ -53,6 +53,7 @@ Interactor [right click] you:
 ## Trivia
 1. I have no idea whether these interactions even work, I got no one to test with lmao. Plz tell if they actually don't work
 2. If your Foxtype is set to Fox pup, all Fox sounds played throughout this origin will have a higher pitch
+3. The 3s interaction cooldown is bounded to the interactor. And the countdown is achieved by this hidden power. Meaning that, if you have 3 fox origin players nearby, you almost have no cooldown at all... (1s at most)
 
 ---
 
