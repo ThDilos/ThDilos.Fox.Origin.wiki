@@ -28,23 +28,29 @@ Download these 2 files before the tutorial!
 
 ![4](https://github.com/user-attachments/assets/8b529901-2c5a-4d86-9e08-1771739ed828)
 
-6. You will see it appear in game, left click it once
+6. Right Click on the file, unzip it into the current folder, delete the old .Zip
+
+<img width="627" height="90" alt="屏幕截图 2025-09-05 095151" src="https://github.com/user-attachments/assets/0372fea8-69f9-483c-ae95-95c035f3d01a" />\
+_Skipping this step will cause error when using the Changing Texture Emotes_
+
+
+7. You will see it appear in game, left click it once
 
 ![5](https://github.com/user-attachments/assets/dddac726-610e-454b-b11d-7987d5cf5d0b)
 
-7. Click [Upload avatar to the Cloud] so you will automatically activate the avatar once you enter a world, and so that others can see your avatar
+8. Click [Upload avatar to the Cloud] so you will automatically activate the avatar once you enter a world, and so that others can see your avatar
 
 ![8](https://github.com/user-attachments/assets/8bdccb39-e75b-407f-b614-be48fb210583)
 
-8. Next, you'll probably see this error message, it means you need to turn up your Permission Level
+9. Next, you'll probably see this error message, it means you need to turn up your Permission Level
 
 ![6](https://github.com/user-attachments/assets/c3194b22-a069-4c0b-9c45-122740b877e9)
 
-9. Go to Permission Tab and Drag your name Down to **Max Permission**
+10. Go to Permission Tab and Drag your name Down to **Max Permission**
 
 ![7](https://github.com/user-attachments/assets/8bbc8a1d-8cf4-4616-98aa-6eea2a844b1f)
 
-10. Click [Reload All]
+11. Click [Reload All]
 
 ![9](https://github.com/user-attachments/assets/44c82332-8579-425e-8ee7-63db1870f5c3)
 
