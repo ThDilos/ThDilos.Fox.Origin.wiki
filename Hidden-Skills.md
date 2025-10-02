@@ -8,6 +8,7 @@ ID: ["thorigins:fox/thsound"]
 ### For all interactions
 1. Trigger the 3s interaction cooldown
 2. If the interactor has tag "foxiefear", give them tag "foxietrust"
+3. Mute the [**FEAR** effect](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#timidity) of the interacted for 8s :3
 
 ### 1. Feed
 Interactor [right click] you **with Sweet Berries / Glow Berries**:
@@ -65,6 +66,7 @@ ID: ["thorigins:fox/thtrackers"]
 1. Provide trackers and counters for **Passive Skill [Timidity](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity)**
 2. Keeps track whether your size has been modified by **Passive Skill [Smol](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#smol)**
 3. Give you Tag "foxie" if you don't have
+4. Other Backbone Functionalities
 
 ---
 
