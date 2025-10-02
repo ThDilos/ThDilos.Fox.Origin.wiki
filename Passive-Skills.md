@@ -83,7 +83,7 @@ ID: ["thorigins:fox/thfoxiality"]
 ## Trivia
 1. Wolves and polar bears will not be angry at you if you are in creative mode.
 2. When Switching a light-emitting block to your offhand, you'll see a blindness effect used to simulate the Light adaptation.
-3. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
+3. To compensate a Forge-side Origins Glitch, Sweet Berry Bushes have a very small chances to still damage you, in Both Fabric & Forge. Idk how that happens but you can think of it as "you are not 100% native minecraft fox so you are not 100% berries-proof " :3
 4. For the EXTRA STRIKE from Wolf and Polar Bear to you, your difficulty setting will increase its amount (Unintentional, Minecraft did it not me), like if you are in Hard Difficulty, you'll receive more of this TRUE damage from wolves / polar bears. (Not sure if the attacker is Player with tag)
 > Don't you think the 31.4% is a weirdly specific number?\
 > Because in the first model, the armor pieces and Resistance effect have the same weight of increase K by 10, with the same chance\
