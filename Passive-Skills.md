@@ -259,6 +259,9 @@ ID: ["thorigins:fox/thweak"]
 >2. Your damage with it is reduced by 50%
 >3. You will have chance to trigger some special surprises >:3 all luck-based
 
+## Trivia
+For some reason you get a one-time-fall-damage-shield after using the mace. This is in fact not intended xwx
+
 ---
 
 ## Trivia
