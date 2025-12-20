@@ -16,6 +16,11 @@ Interactor [right click] you **with Sweet Berries / Glow Berries**:
 2. Give you foodpoints and saturation that equal to a berries to them
 3. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
 
+### 2. Belly Rub
+Interactor [right click] you while **their eye distance to your hitbbox is <= 0.8 block** AND **they are sneaking**
+1. Play wolf.whine and cat.purr sound
+2. Send messages to both players
+
 ### 2. Hug
 Interactor [right click] you while **their eye distance to your hitbbox is <= 0.8 block**
 1. Play wolf.whine sound
