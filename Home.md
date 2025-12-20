@@ -40,18 +40,25 @@ This Wiki explains all the powers and skills this origin has, in detail.
 ```
 
 ## Trigger Available
-> Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin Mode] with /trigger foxtype
->> The respective foxtype is:\
+> Change [Fox displayed](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Hidden-Skills#the-sleepin-mode) when entering [Sleepin Mode] with `/trigger FoxType set [Value]`
 >>-1.Disable [Sleepin Mode]\
 >>0.Red Fox [Default]\
 >>1.Snow Fox\
 >>2.Red Fox Pup\
 >>3.Snow Fox Pup\
 >>4. [Jump back to 0]
-
->>More than 5. Figura-Compatible Mode
+>>5. Figura-Compatible Mode
+>>6. Figura-Compatible Mode (Higher pitched sound)
 >>>When the [Sleepin Mode] is Triggered:
 >>>1. There is no Invisibility
 >>>2. There is no Fox summoned
 >>>3. There is no scale change to modify your hitbox
 >>>4. You will make fox.sleep sound every 3s
+
+> Some extra functionalities by using `/trigger FoxType add [Value]`
+>>10. Toggle Night Vision Fix (Apply Permanent NightVision 1 to Player, in case Forge / Shader breaks the Origins' Passive Nightvision effect)
+>>20. Reset Most of the skills, require you to relog into the world (MIGHT fix some broken powers)
+>>30. ":3"
+>>40. Toggle [Sleepin Mode] Countdown (Whether not moving for 1min will auto-entering the mode)
+>>50. Toggle Destroy Terrain by Evolution Foxes
+>>60. Toggle Fox Soundboard (Use Hotbar 1-7 to emit sounds)
