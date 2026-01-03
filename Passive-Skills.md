@@ -185,7 +185,8 @@ ID: ["thorigins:fox/thhunger"]
 ## Core Effects
 1. When foodlevel > 6, the base exhaustion speed increases to 150%
 2. Attack speed increases to 125%
-3. Foodlevel greatly affects the damage you deal:
+3. Foodlevel greatly affects the damage you deal:\
+`Final Damage Dealt = Base Damage * (0.4 + Current FoodLevel * 0.03025)` i.e.:
 >* When at max(==20), damage bonus by 5%
 >* When at 7-9 icons(14-18), damage dealt reduces to 90%
 >* When at 5-7 icons(10-14), damage dealt reduces to 80%
@@ -222,7 +223,7 @@ When meeting certain conditions, apply "Fear" effect
 * Spawn of Lightning
 * Current Health is less than 3 hearts
 * In the Nether / In the End
-* 18 blocks near an entity with tag "foxiefear" but without tag "foxie_trust"
+* 18 blocks near an entity with tag "foxie_fear" but without tag "foxie_trust"
 * 18 blocks near a Human / Enderian / Blazeborn / Shulk Origin Player without tag "foxie_trust"
 
 [Right Click] a Tamed Wolf with empty hand to give it tag 'foxie_trust', this wolf will not be feared by player with this fox origin.
