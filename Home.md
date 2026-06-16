@@ -62,3 +62,4 @@ This Wiki explains all the powers and skills this origin has, in detail.
 >>40. Toggle [Sleepin Mode] Countdown (Whether not moving for 1min will auto-entering the mode)
 >>50. Toggle Destroy Terrain by Evolution Foxes
 >>60. Toggle Fox Soundboard (Use Hotbar 1-7 to emit sounds)
+>>70. Toggle Hide the Fear Bossbar
