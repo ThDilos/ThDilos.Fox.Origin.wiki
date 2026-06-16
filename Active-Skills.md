@@ -125,6 +125,8 @@ Enter the [Sleepin] Mode:
 Hold [SaveToolbarActivator] (Default **C**) against a player to mount on them\
 Slime, armor stand, bee can also be riden. Ridable Entity can be changed in \data\thorigins\tags\entity_types\ridable.json
 
+If you are sneaking, press [SaveToolbarActivator] against a _trusted_ player will revoke the trust instead.
+
 ### If you are riding
 1. Press [Sprint] (Default **Ctrl**) will immediately enter [Sleepin] Mode
 2. Press [Swap Offhand Item] (Default **F**) to exit [Sleepin] Mode without dismounting
