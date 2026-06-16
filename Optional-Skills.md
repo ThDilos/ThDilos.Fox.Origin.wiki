@@ -34,8 +34,8 @@ Remove the annoying fall sound you hear when you fall from >4 blocks height. Eve
 2. The leash broke if your relative distance is >10 blocks
 3. You can be restrained to a fence
 4. You can spam [Sneak] to escape from a leash
+5. If the leasher [Sneak] while leashing, the breaking distance is increased to 100 blocks (Almost unbreakable by distance)
 
 ### Drawbacks
-1. I have absolutely no idea whether this power even work in Multiplayer.
-2. If you quit, leash broke?
-3. A leasher can only leash 1 player at the same time. Solvable but I got lazy :3
+1. Leash particle is ugly, because it's literally a raycast every tick
+2. If you quit, leash broke
