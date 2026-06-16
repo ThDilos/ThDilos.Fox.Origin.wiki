@@ -32,14 +32,18 @@ ID: ["thorigins:fox/thfoxiality"]
 >1. Not under shade (exposed to sky)
 >2. There are fear factors nearby (From Passive Skill Timidity)
 >3. When during Hunt Phase (From Active Skill Hunt)
+>4. When 12 blocks near an armor stand
 7. Your damage against Merling and Avian origins increased to 115% (Manually give something tag "foxie_prey" will add that entity to this group)
 8. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
 9. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
-10. Every second tp pickupable items in a 2 blocks range to you
-10. Foxes in 16 block radius will trust you
-11. Anger Wolves and Polar bears in 18 block radius
-12. Wolves and Polar bears (All entities defined in `thorigins:predator`) receives speed 2 and dolphin's grace 1 when chasing after you
-13. Whenever a wolf, a polar bear, or any entity with tag "foxie_predator" hit you, and dealt >= 2.5 damages, you will be:
+10. Grabby Paws:
+>1. Every second tp pickupable items in a 2 blocks range to you
+>2. Player pickup range is increased via `additional entity attributes`
+>3. Entities killed using melee will have their drops tp to you directly
+11. Foxes in 16 block radius will trust you
+12. Anger Wolves and Polar bears in 18 block radius
+13. Wolves and Polar bears (All entities defined in `thorigins:predator`) receives speed 2 and dolphin's grace 1 when chasing after you
+14. Whenever a wolf, a polar bear, or any entity with tag "foxie_predator" hit you, and dealt >= 2.5 damages, you will be:
 >1. After 4 ticks, receive an EXTRA STRIKE (Type: thorigins:predator_bite) [Bypass Invincible Frame, Armor, Enchantments, Resistance Potion Effects]
 >2. This EXTRA STRIKE deals 3 damages
 >3. Apply Weakness 3 and Nausea for 5s, Slowness 5 for 3s to you
@@ -103,6 +107,10 @@ ID: ["thorigins:fox/thfluffy"]
 3. When in rain for 5s / in water for 0.2s trigger soaked effect
 4. When in the snowfall for 5s / in powder snow for 0.5s trigger snowed effect
 5. If you haven't been in soaked / snowed effect for 5 irl minutes, the next `origins:fire` damage you take will set you on fire for 10 seconds
+6. If you have been in soaked / snowed effect in the past 2.5 irl minutes:
+>1. Fire damage received reduced by 75%
+>2. Fire on you is extinguished
+>3. Forward the timer by 10s
 
 **Soaked Effect**:
 Reduce Movement speed by 20% (Avoid by wearing armors with total water_protection level > 4)
@@ -241,8 +249,8 @@ Conquer most fears in various ways:
 >* Wither: Kill 1 Wither
 >* Ender Dragon: Kill 1 Ender Dragon
 >* Lightning: Being struck by lightning 16 times
->* Low Health: Die 8 times
->* In the Nether: Stay in the Nether for 10 irl minutes. (Or equipping elytra / Have fire_resistance / Equipping Armors with Fire_protection level sum >=4)
+>* Low Health: Die or trigger [Totem of Undying] 8 times
+>* In the Nether: Stay in the Nether for 10 irl minutes. (Or Have fire_resistance / Equipping Armors with Fire_protection level sum >=4)
 >* In the End: Stay in the End for 10 irl minutes. (Or equipping elytra)
 
 ---
