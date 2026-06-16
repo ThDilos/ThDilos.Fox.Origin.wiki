@@ -6,8 +6,8 @@ ID: ["thorigins:fox/thsound"]
 ## You can be interacted (**Right Clicked**) by another player:
 (The following sequence is in a big If-Else List. From Top-Down condition checking in sequence)
 ### For all interactions
-1. Trigger the 3s interaction cooldown
-2. If the interactor has tag "foxiefear", give them tag "foxietrust"
+1. Trigger the 3s interaction cooldown (For **each** player)
+2. Give interactor tag "foxie_trust" if not has
 3. Mute the [**FEAR** effect](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#timidity) of the interacted for 8s :3
 
 ### 1. Feed
@@ -16,30 +16,32 @@ Interactor [right click] you **with Sweet Berries / Glow Berries**:
 2. Give you foodpoints and saturation that equal to a berries to them
 3. 20% Chance to apply a random positive effect (Same as the effects from Passive Skill Unique Taste)
 
-### 2. Belly Rub
+### 2. Brush Fur
+Interactor [right click] you **with brush**:
+1. Play brushing sound (bypass 3s interaction cooldown but with a random CD)
+2. 10% to drop a string to the interactor, can only be triggered once per 30s for the interacted
+3. Play cat.purr sound
+
+### 3. Belly Rub
 Interactor [right click] you while **their eye distance to your hitbbox is <= 0.8 block** AND **they are sneaking**
 1. Play wolf.whine and cat.purr sound
 2. Send messages to both players
 
-### 2. Hug
+### 4. Hug
 Interactor [right click] you while **their eye distance to your hitbbox is <= 0.8 block**
 1. Play wolf.whine sound
 2. Send messages to both players
 
-### 3. Pet
+### 5. Pet
 Interactor [right click] you while **both of you are not looking at each other's head at the same time**:
 1. Play cat.purr sound
 2. Send messages to both players
 3. Halve the timer for triggering the [Sleepin] Mode
 
-### 4. Boop
+### 6. Boop
 Interactor [right click] you:
 1. Play fox.ambient sound
 2. Send messages to both players
-
-### 5. Open to more suggestions :3 hmu on discord
-1. Must not collide with the above trigger
-2. E.g. Interactor uses a [Brush] to [right click] you to xxx that carrying out xxx actions
 
 ## Fox Sonuds:
 ### Play Fox Sounds:
