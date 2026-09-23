@@ -27,7 +27,7 @@ Obtain: Hit by someone using a stick. Can be obtain in singleplayer if a hostile
 
 ### Brave Litol Fox
 _Conquer all fears_\
-Obtain: Conquer all fears, including the 7 below with the [Hero of the Village] advancement.
+Obtain: Conquer all fears, including the 6 below with the [Hero of the Village] advancement.
 
 ### Nine-Lives
 _Conquer the fear of death by escaping from it 8 times_\
