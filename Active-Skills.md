@@ -25,6 +25,8 @@ Upon landing, or inside any movement-blocking/affecting blocks(liquid, ladders, 
 
 This skill can only be used when food level > 0. i.e. Have at least 0.5 bar of hunger.
 
+If the Armor Restriction from Passive Skill [[Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak)] is triggered, Pounce Strength is greatly reduced.
+
 ---
 
 ## Extra Mechanics
@@ -53,7 +55,34 @@ Your next **pounce** in this direction will have additional effects of:
 
 Landing / initiate another pounce will end / refresh the Magnetoreception.
 
-If the Armor Restriction from Passive Skill [[Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak)] is triggered, Pounce Strength is greatly reduced.
+### Mousing:
+If you pounced, and landed on a `#minecraft:snow` block while
+1. Empty Handed
+2. Looking Straight Down `x_rotation=70..90`
+
+You will start the Mousing Sequence.
+
+A total of 3 tries will be attempted, 2 ticks after landing, 1s each.\
+Upon success, grant player 5 foodpoints, 3 saturation.
+
+If player moved, or selected an item, subsequent attempts are aborted.
+
+**Success Factor**\
+Success Factor directly relates with how probable an attempt will be successful, from 10% at lowest (1) to 75% at highest (10)
+
+Success Factor deciding Factors:
+> Base: 1 (Will not be lower than 1)\
+> After Pounce (Always triggers): +2\
+> In Hunt: Daytime +1 | Midnight +2\
+> Magnetoreception: SW +2 | NE +4
+
+Thus, the highest attainable success factor is 1 + 2 + 2 + 4 = 9
+
+Each mousing attempt (out of 3) will reduce success factor by 1.
+E.g. 9 -> 8 -> 7 or 1 -> 1 -> 1 (Will never be lower than 1)
+
+After a successful mousing attempt, there is an internal countdown of `30s`\
+When this countdown is activated, success factor is locked at 1. So that you won't be getting many mouses during a short time
 
 ---
 
