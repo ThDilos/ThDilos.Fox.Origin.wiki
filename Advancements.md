@@ -25,6 +25,10 @@ Obtain: Eat a sweet berries (5%) or a glow berries (10%) and receive a positive 
 _Sounds empty..._\
 Obtain: Hit by someone using a stick. Can be obtain in singleplayer if a hostile mob is holding a stick.
 
+###　Snacks Squeaking in the Snow
+_Catch a mouse by pouncing & diving straight down into a snow block_\
+Obtain: As suggested in description. See detail in Active Skill [Pounce]
+
 ### Brave Litol Fox
 _Conquer all fears_\
 Obtain: Conquer all fears, including the 6 below with the [Hero of the Village] advancement.
@@ -103,6 +107,10 @@ Obtain: Use Active Skill [Foxify]:
 1. Mount on an axolotl
 2. Enter [Sleepin Mode]
 3. Change to Sit Posture
+
+### Overjoyed Foxie
+_Received affections in all possible ways_\
+Interacted by player in all 6 ways.
 
 ### Crits From Heaven
 _Deal no less than 100 damage in a single hit_\
